@@ -35,4 +35,7 @@ def KrigingCo2mpas(x, ysc, ssc, theta, beta, gamma, s):
 
     return ysc.ix[0,0] + ysc.ix[1,0]*scalLoss
 ```
- 
+
+***
+
+To be filled.
