@@ -1,1 +1,1 @@
-Welcome to the reporting wiki!
+This wiki represents the road-map for exploring the reporting repository along with a short description of the various activities and tasks, and main results and conclusions.
