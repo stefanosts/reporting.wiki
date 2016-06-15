@@ -2,7 +2,7 @@ This wiki represents the road-map for exploring the reporting repository along w
 
 ## Contents
 
-### [Parametric CO2MPAS model](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-model)
+### [Parametric CO2MPAS Model](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-model)
 This section describes the main differences of the parametric branch of the CO2MPAS project as compared with the main CO2MPAS branches.
 
 ### Web Database Runs
