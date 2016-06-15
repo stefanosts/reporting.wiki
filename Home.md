@@ -9,7 +9,7 @@ This section describes the main differences of the parametric branch of the CO2M
 This section outlines the work performed to run the web database. It includes a description of the database and the various assumptions for the unknown parameters, together with the main outputs/results of the exercise.
 
 ### [Correlation Coefficients](https://github.com/stefanosts/reporting/wiki/Correlation-Coefficients)
-On that section, a short description of the activities performed to calculate the **_WLTP/NEDC correlation coeffients_** is given, along with the main results.
+On that section, a short description of the activities performed to calculate the **_WLTP/NEDC correlation coefficients_** is given, along with the main results.
 
 ### [Other/Additional Activities](https://github.com/stefanosts/reporting/wiki/Other-Activities)
 This section includes additional and/or complementary activities used both for the other tasks or independently.
