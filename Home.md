@@ -8,6 +8,9 @@ This section describes the main differences of the parametric branch of the CO2M
 ### [Web Database Runs](https://github.com/stefanosts/reporting/wiki/Web-Database-Runs)
 This section outlines the work performed to run the web database. It includes a description of the database and the various assumptions for the unknown parameters, together with the main outputs/results of the exercise.
 
+### [Road Loads](https://github.com/stefanosts/reporting/wiki/Road-Loads)
+This section presents the various analyses concerning the calculation of a vehicle's Road Loads. The various tasks targeted at the estimation of the road load coefficients that were used, mainly, for the [Web Database Runs](https://github.com/stefanosts/reporting/wiki/Web-Database-Runs).
+
 ### [Green Driving](https://github.com/stefanosts/reporting/wiki/Green-Driving)
 This section describes the main activities performed for the preparation of the **_Green Driving_** tool.
 
