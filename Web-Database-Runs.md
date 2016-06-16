@@ -9,3 +9,7 @@ The purpose of the present activity is the estimation of the CO2 emissions for b
 ## Calculation and Validation of Unavailable Inputs
 
 # Results
+
+### Outputs Log
+
+A log of the various outputs along the development of the tool is available [here](_run_db-linear)
