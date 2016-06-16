@@ -6,4 +6,6 @@ The purpose of the present activity is the estimation of the CO2 emissions for b
 
 # Methodology
 
+## Calculation and Validation of Unavailable Inputs
+
 # Results
