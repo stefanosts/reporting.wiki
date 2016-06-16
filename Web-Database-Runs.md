@@ -13,7 +13,9 @@ The purpose of the present activity is the estimation of the CO2 emissions for b
 The most updated runs of the web database are available [here](https://github.com/stefanosts/reporting/blob/master/data/web_database_runs/_run_database_final_2015_NO_sAl.xlsx); while the main results are depicted bellow.
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/web_database_runs/co2_vs_mro.PNG)
+
 ![](https://github.com/stefanosts/reporting/blob/master/images/web_database_runs/parametric_vs_target.PNG)
+
 ![](https://github.com/stefanosts/reporting/blob/master/images/web_database_runs/simulated_co2_vs_mro.PNG)
 
 ### Outputs Log
