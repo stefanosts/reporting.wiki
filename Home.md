@@ -11,6 +11,9 @@ This section outlines the work performed to run the web database. It includes a 
 ### [Road Loads](https://github.com/stefanosts/reporting/wiki/Road-Loads)
 This section presents the various analyses concerning the calculation of a vehicle's Road Loads. The various tasks targeted at the estimation of the road load coefficients that were used, mainly, for the [Web Database Runs](https://github.com/stefanosts/reporting/wiki/Web-Database-Runs).
 
+### [Databases Merging](https://github.com/stefanosts/reporting/wiki/Databases-Merging)
+A short description of the work performed to merge the EEA database with the Web Database. The target of the present activity is mainly the assignment of annual sales registrations to each individual vehicle of the Web Database.
+
 ### [Green Driving](https://github.com/stefanosts/reporting/wiki/Green-Driving)
 This section describes the main activities performed for the preparation of the **_Green Driving_** tool.
 
