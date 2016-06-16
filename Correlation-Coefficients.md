@@ -36,6 +36,6 @@ The same approach with the one used for the [Green Driving Tool](https://github.
 ![](https://github.com/stefanosts/reporting/blob/master/images/nedc_mini-phases.PNG)
 ![](https://github.com/stefanosts/reporting/blob/master/images/wltp_mini-phases.PNG)
 
-
-
 # Results
+
+To be filled.
