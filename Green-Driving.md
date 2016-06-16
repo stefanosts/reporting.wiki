@@ -1,6 +1,18 @@
+# The Green Driving Tool
+
+Short description of the tool / To be filled.
+
+# Purpose
+
 To be filled.
 
-***
+# Methodology
+
+Description of the overall methodology: preparation of the database, meta-model, electrics, server.
+
+## Use of CO2MPAS
+
+Description of the work performed to prepare the database, using calibrated models representing the different segments. Segmentation, simulation plan, etc. To be filled.
 
 ## Use of the Web Database
 
