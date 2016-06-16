@@ -29,6 +29,8 @@ _Solution :_ Mini-phases were defined for NEDC - as demonstrated bellow - allowi
 
 ### Use of the Web Database and the [Parametric CO2MPAS Model](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Model). [On-going]
 
+The ideas was to use the data available from the web database and extract the coefficients for the various segments. In order to 
+
 **_extended-phases web database runs_**,
 
 # Results
