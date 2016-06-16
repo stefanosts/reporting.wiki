@@ -15,10 +15,10 @@ In order to achieve that, the following two tasks had to be implemented on top o
 The results of the above work / the [Parametric CO2MPAS](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-model) runs for conventional vehicles, can be found [here](https://github.com/stefanosts/reporting/blob/master/data/green_driving/_results_2015.xlsx) (_results contained here concern the 1,292 cars of the final web database for 2015, and for the various WLTP mini-phases; the last rows represent the whole WLTP cycle for cross checking (as it can be seen from the initial T)_), while all results of the calibration of the Kriging meta-model on those are available here: _J:\Sustainable Transport Unit\CO2_from_Road_Transport\ComplemetaryActivities\GreenDriving\simulations\mm_3_.
 
 For reference, the following pictures present the results of the Kriging meta-model for gasoline turbo vehicles.
-
-![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_emission.jpg)
-![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_hev.jpg)
-![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_phev.jpg)
+  
+![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_emission.jpg)  
+![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_hev.jpg)  
+![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_phev.jpg)  
 
 As it can be seen, a first attempt was also made to calibrate meta-models both for conventional and electric / electrified vehicles in order to avoid running _"Claudio's model for electric vehicles"_ on the server side and use directly a meta-model for both types of vehicles. As it can be seen, the Kriging meta-model fails to capture well the results for the electric / electrified vehicles, leading to an alternative approach, as explained below. 
 
