@@ -29,8 +29,13 @@ _Solution :_ Mini-phases were defined for NEDC - as demonstrated bellow - allowi
 
 ### Use of the Web Database and the [Parametric CO2MPAS Model](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Model). [On-going]
 
-The ideas was to use the data available from the web database and extract the coefficients for the various segments. In order to 
+The idea was to use the data available from the web database and extract the coefficients for the various segments. Since electrics / electrified vehicles can dramatically affect the results / the coefficient factors for the various penetration scenarios, it is of crucial importance to include electrics / electrified vehicles in the analysis. 
 
-**_extended-phases web database runs_**,
+The same approach with the one used for the [Green Driving Tool](https://github.com/stefanosts/reporting/wiki/Green-Driving) was used here. Each individual car of the Web Database has been simulated as a hybrid, plugin-hybrid, and electric, using _"Claudio's model for electric vehicles"_ as described in the relative section of the Green Driving tool. Both cycles, WLTP and NEDC, have been divided into short duration mini-phases allowing for an accurate estimation of their behavior / of the evaluation of the SOC throughout the complete cycle. The two figures below present the division of the two cycles, while the relative data are accessible [here](https://github.com/stefanosts/reporting/blob/master/data/correlation_coefficients/WLTP.xlsx). It has to be noted that the mini-phases defined here for WLTP are not the ones used for the Green Driving tool since the scope is different: use of the complete cycle, as opposed to the use of each phase; they have been altered and defined as a sequence with a total duration equal to the one of the legislated cycle to facilitate the calculation of the overall CO2 emission over WLTP of electrics / electrified vehicles.
+
+![](https://github.com/stefanosts/reporting/blob/master/images/nedc_mini-phases.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/wltp_mini-phases.PNG)
+
+
 
 # Results
