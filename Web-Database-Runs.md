@@ -20,4 +20,4 @@ The most updated runs of the web database are available [here](https://github.co
 
 ### Outputs Log
 
-A log of the various outputs along the development of the tool is available [here](_run_db-linear)
+A log of the various outputs along the development of the tool is available [here]().
