@@ -28,11 +28,11 @@ The results of the above work / the [Parametric CO2MPAS](https://github.com/stef
 
 For reference, the following pictures present the results of the Kriging meta-model for gasoline turbo vehicles.
   
-![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_emission.tiff)
-![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_hev.tiff)
-![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_phev.tiff)
+![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_emission.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_hev.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/GT_AT_co2_phev.PNG)
 
-As it can be seen, a first attempt was also made to calibrate meta-models both for conventional and electric / electrified vehicles in order to avoid running _"Claudio's model for electric vehicles"_ on the server side and use directly a meta-model for both types of vehicles. As it can be seen, the Kriging meta-model fails to capture well the results for the electric / electrified vehicles, leading to an alternative approach, as explained below. 
+As it can be seen, a first attempt was also made to calibrate meta-models both for conventional (_co2_emission_) and electric / electrified vehicles (_co2_hev & co2_phev_) in order to avoid running _"Claudio's model for electric vehicles"_ on the server side and use directly a meta-model for both types of vehicles. As it can be seen, the Kriging meta-model fails to capture well the results for the electric / electrified vehicles, leading to an alternative approach, as explained below. 
 
 ### Calibration of the Kriging meta-model for electrics
 
