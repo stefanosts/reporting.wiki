@@ -38,7 +38,9 @@ As it can be seen, a first attempt was also made to calibrate meta-models both f
 
 The Kriging approach is really sensitive to "non-continuous" outputs, where "steps" are present (_Put reference here_). As it can be seen from the raw data that is the case for the CO2 emissions from electric / electrified vehicles. This is expected given that the operation of electrics / electrified vehicles is highly affected by the various strategies included, which changes the way some of the outputs are calculated. In order to bypass this problem, all of possible outputs are calculated - as continuous variables - and fed into Kriging for calibration. The various strategies should be implemented at a later stage at the server side.
 
-Results of _"Claudio's model for electric vehicles"_ - the input of Kriging - are provided [here](https://github.com/stefanosts/reporting/blob/master/data/green_driving/_results_electrics.xlsx).
+Results of _"Claudio's model for electric vehicles"_ - the input of Kriging - are provided [here](https://github.com/stefanosts/reporting/blob/master/data/green_driving/_results_electrics.xlsx). 
+
+A script has been prepared to combine inputs and outputs per segment and produce the files to be used for the Kriging meta-model calibration (commit: [515a415](https://github.com/stefanosts/reporting/commit/515a415882db7c6cba606909176370645595bf6a)). The script is available [here](https://github.com/stefanosts/reporting/blob/master/activities/green_driving/reformat_to_kriging.py), while the results of the script's run / inputs for Kriging meta-model's calibration are available [here](https://github.com/stefanosts/datasets/tree/master/green_driving/mm/inputs) (_private repo_).
 
 # Results
 
