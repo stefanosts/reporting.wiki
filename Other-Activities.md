@@ -29,7 +29,7 @@ _Commit:_ [02933b6](https://github.com/stefanosts/reporting/commit/02933b6f797b9
 
 ### Kriging Implementation on Python
 
-The simulation part of the Kriging Metamodel - NOT the calibration of the model - used in the Green Driving tool is implemented in Python. The whole project is contained [here](https://github.com/stefanosts/reporting/tree/master/activities/Kriging), including the various inputs / outputs of the tool and the target values originating from the runs of the original tool in Matlab, while the main function which is included in the [krig.py]https://github.com/stefanosts/reporting/tree/master/activities/Kriging/krig.py) file is presented here.
+The simulation part of the Kriging Metamodel - NOT the calibration of the model - used in the Green Driving tool is implemented in Python. The whole project is contained [here](https://github.com/stefanosts/reporting/tree/master/activities/Kriging), including the various inputs / outputs of the tool and the target values originating from the runs of the original tool in Matlab, while the main function which is included in the [krig.py](https://github.com/stefanosts/reporting/tree/master/activities/Kriging/krig.py) file is presented here.
 
 ```
 def KrigingCo2mpas(x, ysc, ssc, theta, beta, gamma, s):
@@ -62,5 +62,3 @@ def KrigingCo2mpas(x, ysc, ssc, theta, beta, gamma, s):
 ```
 
 ***
-
-To be filled.
