@@ -44,9 +44,9 @@ A pool of 26 tested cars is available, on both NEDC and WLTP TMH configurations.
 
 The source excel file of the measured cars is available [here](https://github.com/stefanosts/datasets/blob/master/correlation_coefs/measured_cars_ratios.xlsx) (private), while a summary of the resulting ratios is given bellow.
 
-<img src="https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_table.png" width="400" height="185" />
+<img src="https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_table.png" width="400" height="185" /> 
 
-![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_graph.png)
+<img src="https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_graph.png" width="60%" height="60%" />
 
 ### Web Database & [Parametric CO2MPAS Model](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Model)
 
@@ -55,3 +55,5 @@ The [Web Database](https://github.com/stefanosts/reporting/wiki/Web-Database-Run
 A summary of the coefficients for the different categories, followed by figures for each individual drive-trains, are provided bellow.
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/simulated_cars_table.png)
+
+![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/correlation_coefs.PNG)
