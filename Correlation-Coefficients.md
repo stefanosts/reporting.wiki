@@ -33,9 +33,17 @@ The idea was to use the data available from the web database and extract the coe
 
 The same approach with the one used for the [Green Driving Tool](https://github.com/stefanosts/reporting/wiki/Green-Driving) was used here. Each individual car of the Web Database has been simulated as a hybrid, plugin-hybrid, and electric, using _"Claudio's model for electric vehicles"_ as described in the relative section of the Green Driving tool. Both cycles, WLTP and NEDC, have been divided into short duration mini-phases allowing for an accurate estimation of their behavior / of the evaluation of the SOC throughout the complete cycle. The two figures below present the division of the two cycles, while the relative data are accessible [here](https://github.com/stefanosts/reporting/blob/master/data/correlation_coefficients/WLTP.xlsx). It has to be noted that the mini-phases defined here for WLTP are not the ones used for the Green Driving tool since the scope is different: use of the complete cycle, as opposed to the use of each phase; they have been altered and defined as a sequence with a total duration equal to the one of the legislated cycle to facilitate the calculation of the overall CO2 emission over WLTP of electrics / electrified vehicles.
 
-![](https://github.com/stefanosts/reporting/blob/master/images/nedc_mini-phases.PNG)
-![](https://github.com/stefanosts/reporting/blob/master/images/wltp_mini-phases.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/nedc_mini-phases.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/wltp_mini-phases.PNG)
 
 # Results
 
-To be filled.
+### Real Data
+
+A pool of 26 tested cars is available, on both NEDC and WLTP TMH configurations. This pool represents a starting point for a quick evaluation of the correlation coefficients, though it cannot be considered sufficient in numbers to be representation of the various fleet segments/categories. Additionally, no HEVs & PHEVs are available.
+
+The source excel file of the measured cars is available [here](https://github.com/stefanosts/datasets/blob/master/correlation_coefs/measured_cars_ratios.xlsx) (private), while a summary of the resulting ratios is given bellow.
+
+![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_table.png)
+
+![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_graph.png)
