@@ -44,7 +44,7 @@ A pool of 26 tested cars is available, on both NEDC and WLTP TMH configurations.
 
 The source excel file of the measured cars is available [here](https://github.com/stefanosts/datasets/blob/master/correlation_coefs/measured_cars_ratios.xlsx) (private), while a summary of the resulting ratios is given bellow.
 
-![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_table.png)
+<img src="https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_table.png" width="400" height="185" />
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_graph.png)
 
