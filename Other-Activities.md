@@ -8,21 +8,20 @@ A script has been prepared to test various temperature model functions. The targ
 
 The draft script is accessible [here](https://github.com/stefanosts/reporting/blob/master/activities/other/test_temperature_functions.py), while some preliminary results are given bellow.
 
-
 **_Initial Implementation_**
 
-The initial physical model is used, amended with a linear effect of the square of the temperature in the delta Q.
-_Commit:_ [2490c2e](https://github.com/stefanosts/reporting/commit/2490c2ec9e4e0b1e892eaf709362ec70801e024e)
+The initial physical model is used, amended with a linear effect of the square of the temperature in the delta Q
+(Red is the simulation, black is the target points (CO2MPAS output)). _Commit:_ [2490c2e](https://github.com/stefanosts/reporting/commit/2490c2ec9e4e0b1e892eaf709362ec70801e024e)
 
-_Red is the simulation, black is the target points (CO2MPAS output)._
 ![](https://github.com/stefanosts/reporting/blob/master/images/other/initial_implementation.png)
 
 
 **_PID Type of Function_**
-A simplified PID controller is implemented as a function for the temperature's calculation.
+
+A simplified PID controller is implemented as a function for the temperature's calculation
+(Red is the simulation, black is the target points (measurement)).
 _Commit:_ [02933b6](https://github.com/stefanosts/reporting/commit/02933b6f797b96864d388494cda7729e8ab974e7)
 
-_Red is the simulation, black is the target points (measurement)._
 ![](https://github.com/stefanosts/reporting/blob/master/images/other/pid_type.png)
 
 
