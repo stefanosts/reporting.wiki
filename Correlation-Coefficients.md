@@ -57,3 +57,5 @@ A summary of the coefficients for the different categories, followed by figures 
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/simulated_cars_table.png)
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/correlation_coefs.PNG)
+
+As it can be seen from the figures for the HEVs, there seem to be an issue with the calculation of CO2. The two groups that are formulated on the graph do not concern fuel and/or gearbox type grouping. **TO BE CHECKED**
