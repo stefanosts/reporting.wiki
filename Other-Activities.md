@@ -2,6 +2,22 @@ A summary / outline of other, additional or complementary, activities is present
 
 ***
 
+### Test Temperature Model Functions
+
+A script has been prepared to test various temperature model functions. The target is to test both the "physical" temperature model used in the [Parametric CO2MPAS Model](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-model) on the pool of cars that have been measured, and other models before implementing them in the official version of [CO2MPAS](https://co2mpas.io/).
+
+The draft script is accessible [here](https://github.com/stefanosts/reporting/blob/master/activities/other/test_temperature_functions.py), while some preliminary results are given bellow.
+
+**_Initial Implementation_**
+
+The initial physical model is used, amended with a linear effect of the square of the temperature in the delta Q.
+_Commit:_ [2490c2e](https://github.com/stefanosts/reporting/commit/2490c2ec9e4e0b1e892eaf709362ec70801e024e)
+
+![](D:\Work\reporting.git\images\correlation_coefs\initial_implementation.png)
+
+
+***
+
 ### Kriging Implementation on Python
 
 The simulation part of the Kriging Metamodel - NOT the calibration of the model - used in the Green Driving tool is implemented in Python. The whole project is contained [here](https://github.com/stefanosts/reporting/blob/master/Kriging), including the various inputs / outputs of the tool and the target values originating from the runs of the original tool in Matlab, while the main function which is included in the [krig.py](https://github.com/stefanosts/reporting/blob/master/Kriging/krig.py) file is presented here.
