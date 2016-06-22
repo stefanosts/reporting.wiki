@@ -47,3 +47,11 @@ The source excel file of the measured cars is available [here](https://github.co
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_table.png)
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/real_cars_graph.png)
+
+### Web Database & [Parametric CO2MPAS Model](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Model)
+
+The [Web Database](https://github.com/stefanosts/reporting/wiki/Web-Database-Runs) results are used for the extraction of the correlation coefficients.
+
+A summary of the coefficients for the different categories, followed by figures for each individual drive-trains, are provided bellow.
+
+![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/simulated_cars_table.png)
