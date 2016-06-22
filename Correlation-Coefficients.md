@@ -58,4 +58,8 @@ A summary of the coefficients for the different categories, followed by figures 
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/correlation_coefs.PNG)
 
-As it can be seen from the figures for the HEVs, there seem to be an issue with the calculation of CO2. The two groups that are formulated on the graph do not concern fuel and/or gearbox type grouping. **TO BE CHECKED**
+As it can be seen, the coefficients for hybrids are increasing with the size of the vehicle and are much higher than the conventional cars (most probably due to a kind of optimization of the vehicles towards NEDC). This is in agreement with what is presented in the document **_Determining Equivalent Targets memo of 05 Feb. 2016_**.
+
+It has to be noted that the PHEVs refer only to the charge sustaining mode, in which the increase in CO2 of the WLTP is more or less compensated by the increased load due to the battery and by the increase need to recharge the battery in the NEDC with respect to WLTP (**WHY?**). A way to calculate the overall PHEV CO2, including the charge depleting part, still needs to be defined.
+
+Additionally, it can be seen from the figures for the HEVs, that there is might be an issue with the calculation of CO2. The two groups that are formulated on the graph do not concern fuel and/or gearbox type grouping. **TO BE CHECKED**
