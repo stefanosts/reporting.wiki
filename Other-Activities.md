@@ -74,13 +74,13 @@ conn.close()
 
 def run_query(table, p, i, cur):
    q = "SELECT * FROM %s_%s"%(table, p)
-	  cur.execute(q)
-	
- 	 d = {}
- 	 for row in cur:
-   		 d[row[0]] = row[1:]
-		
-	  return pd.DataFrame.from_dict(d, orient='index').reset_index(drop=True).astype('float')
+   cur.execute(q)
+
+   d = {}
+   for row in cur:
+      d[row[0]] = row[1:]
+
+   return pd.DataFrame.from_dict(d, orient='index').reset_index(drop=True).astype('float')
 ```
 
 The raw code can be found [here](https://github.com/stefanosts/reporting/blob/master/activities/Kriging/testph.php)  (test php side) and [here](https://github.com/stefanosts/reporting/tree/master/activities/Kriging/krig.py) (python side / krig.py).
