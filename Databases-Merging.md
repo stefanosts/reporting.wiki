@@ -12,7 +12,7 @@ Two different methodologies have been used:
 
    * **A simulation based approach for supporting CO2 reduction policies for light duty vehicles. A case study on WLTP introduction.**; under review for publication in the _Transportation Research Procedia, 2017_.
 
-2. The second, is based on a more "sophisticated" approach, using **string matching and clustering algorithms**, and tries to group together all records of both databases which refer to each individual vehicle on the market. The on-going work is provided and described on the relevant **ipython notebook** [here](https://gist.github.com/stefanosts/ec13e20102104ceab3712eefaa8e3b2f).
+2. The second, is based on a more "sophisticated" approach, using **string matching and clustering algorithms**, and tries to group together all records of both databases which refer to each individual vehicle on the market. The on-going work is provided and described on the relevant **ipython notebook** [here](https://gist.github.com/stefanosts/ec13e20102104ceab3712eefaa8e3b2f), while the raw files of the on-going work are available on dropbox [here](https://www.dropbox.com/sh/lxgyirq32vvelns/AACsI6PVEPhp_fryK1qWvEusa?dl=0).
 
 #Results
 
