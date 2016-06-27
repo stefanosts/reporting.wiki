@@ -38,8 +38,11 @@ def KrigingCo2mpas(x, ysc, ssc, theta, beta, gamma, s):
 
 The conjuction of the previous function with MySQL and PHP, for the scopes of the [Green Driving Tool](https://github.com/stefanosts/reporting/wiki/Green-Driving), is implemented in the commit [84f8f4e](https://github.com/stefanosts/reporting/commit/84f8f4e3130bb12c8578db9043da11250c1157c7), as described bellow. 
 
-The input array is sent from PHP to Python ([test function](https://github.com/stefanosts/reporting/blob/master/activities/Kriging/testph.php)) via:
+The input array is sent from PHP to Python via:
 ```
+$k = array(0=>1500,1=>1000,2=>1,3=>1,4=>1,5=>1,6=>1,7=>0,8=>0,9=>1.15,10=>0.56,11=>23,12=>0.1,13=>40,14=>23,15=>0);
+$kriging_input_values = array($k, $k, $k)
+
 $kriging_input_values = escapeshellarg(json_encode($kriging_input_values));
 $result = shell_exec('C:\Users\mainelo\Downloads\WinPython-64bit-3.5.1.3\python-3.5.1.amd64\python C:\Users\mainelo\Downloads\WinPython-64bit-3.5.1.3\test\krig.py "'.$kriging_input_values.'" 2>&1');
 ```
@@ -56,31 +59,31 @@ sh = {'ysc': 1, 'ssc': 2, 'theta': 1, 'beta': 1, 'gamma': 1, 's': 15}
 X = pd.DataFrame(x) # The x input must be multiple segments ONLY: TO TEST
 res = []
 for table in tables:
-		ysc = run_query(table, 'ysc', sh['ysc'], cur)
-		ssc = run_query(table, 'ssc', sh['ssc'], cur)
-		theta = run_query(table, 'theta', sh['theta'], cur)
-		beta = run_query(table, 'beta', sh['beta'], cur)
-		gamma = run_query(table, 'gamma', sh['gamma'], cur)
-		s = run_query(table, 's', sh['s'], cur)
+   ysc = run_query(table, 'ysc', sh['ysc'], cur)
+   ssc = run_query(table, 'ssc', sh['ssc'], cur)
+   theta = run_query(table, 'theta', sh['theta'], cur)
+   beta = run_query(table, 'beta', sh['beta'], cur)
+   gamma = run_query(table, 'gamma', sh['gamma'], cur)
+   s = run_query(table, 's', sh['s'], cur)
 
-  r = KrigingCo2mpas(X, ysc, ssc, theta, beta, gamma, s)
-		res.append(r)
+   r = KrigingCo2mpas(X, ysc, ssc, theta, beta, gamma, s)
+   res.append(r)
 		
 cur.close()
 conn.close()
 
 def run_query(table, p, i, cur):
-	 q = "SELECT * FROM %s_%s"%(table, p)
-	 cur.execute(q)
+   q = "SELECT * FROM %s_%s"%(table, p)
+	  cur.execute(q)
 	
- 	d = {}
- 	for row in cur:
-   		d[row[0]] = row[1:]
+ 	 d = {}
+ 	 for row in cur:
+   		 d[row[0]] = row[1:]
 		
-	 return pd.DataFrame.from_dict(d, orient='index').reset_index(drop=True).astype('float')
+	  return pd.DataFrame.from_dict(d, orient='index').reset_index(drop=True).astype('float')
 ```
 
-The database with the values of the Kriging parameters for the different parameters is called 
+The raw code can be found [here](https://github.com/stefanosts/reporting/blob/master/activities/Kriging/testph.php)  (test php side) and [here](https://github.com/stefanosts/reporting/tree/master/activities/Kriging/krig.py) (python side / krig.py).
 
 ***
 
