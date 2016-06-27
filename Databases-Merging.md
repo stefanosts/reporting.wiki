@@ -15,3 +15,5 @@ Two different methodologies have been used:
 2. The second, is based on a more "sophisticated" approach, using **string matching and clustering algorithms**, and tries to group together all records of both databases which refer to each individual vehicle on the market. The on-going work is provided and described on the relevant **ipython notebook** [here](http://localhost:8888/notebooks/EEA.ipynb).
 
 #Results
+
+To be filled.
