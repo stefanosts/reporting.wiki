@@ -85,7 +85,7 @@ def run_query(table, p, i, cur):
 
 The raw code can be found [here](https://github.com/stefanosts/reporting/blob/master/activities/Kriging/testph.php)  (test php side) and [here](https://github.com/stefanosts/reporting/tree/master/activities/Kriging/krig.py) (python side / krig.py).
 
-Overall, as compared with running the kriging calculation from PHP, an improvement of ~9x has been in the calculation time has been achieved. It can be further optimized.
+Overall, as compared with running the kriging calculation from PHP, an improvement of ~9x in the calculation time has been achieved. It can be further optimized.
 
 ***
 
