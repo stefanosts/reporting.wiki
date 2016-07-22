@@ -30,6 +30,33 @@ For reference, the following picture present the CO2 emission results of the Kri
   
 ![](https://github.com/stefanosts/reporting/blob/master/images/green_driving/GT_MT_co2_emission.PNG)
 
+**_Update_**
+
+After having identified a limitation of the previous approach for cases outside the strict "calibration space" of the Kriging - more specifically on the Road Loads and on the combinations of mass/F0 and the noise in F2 introduced by the roofbox - , we decide to extend the space by sampling more cars from the web database and adding a slight noise in parameters that should not "affect" the vehicles.
+
+More specifically, the following steps have been performed (Commit: [16840ff](https://github.com/stefanosts/co2mpas/commit/16840ff4acfc19015407d8d04b42dafbd1e4c78d):
+
+1. Extend the sample with cars from 2014 on-wards; approx. 3,700 cars in total
+2. Further extend the sample with cars having the min and max capacity, power and mass for each segment (dt_mt, dt_at, gna_mt, etc) from all the database (all years); we choose the 100 cars for each case and we add them to the previously selected sample; this leads to an overall sample of 5,700 cars in total certainly including extreme cases
+3. Add a noise to the reference mass; sampled from a normal distribution with mean = 1 and stdev = 0.1 (this is multiplied with the reference value)
+4. Add a random noise to the wheel rolling resistance; can go from 0.0065 to 0.013
+5. Add a noise to the frontal area; sampled from a normal distribution with mean = 1 and stdev = 0.1 (this is multiplied with the reference value)
+6. Add a random noise to f1; can go from 1*reference value to 2*reference value.
+7. Define min and max limits for each segment and each parameter and ask Lorenzo to implement those on the users' selection; the user should not be able to select input values outside this predefined range; bellow the ranges of the selected db (those may change after the co2mpas runs, e.g. completely wrong results)
+
+Ranges:
+
+| | Capacity [cc] | Power [kW] | Mass [kg] |
+| ------- | :-----: | :-----: | :-----: |
+| Segment |	min / max |	min / max |	min / max |
+| DT_MT |	799 /	4164 |	30 /	180 |	742.5 /	3105 |
+| DT_AT |	799 /	5934 |	30 /	368 |	718 /	3553.5 |
+| GNA_MT |	617 /	8277 |	22 /	493 |	498 /	2945.5 |
+| GNA_AT |	796 /	6750 |	29 /	515 |	674 /	3455.5 |
+| GT_MT |	599 /	3980 |	33 /	340 |	668.5 /	2379.5 |
+| GT_AT |	599 /	7993 |	37 /	882 |	730.5 /	3360 |
+
+
 ### Calibration of the Kriging meta-model for electrics
 
 A first attempt to calibrate meta-models both for conventional (_co2_emission_) and electric / electrified vehicles (_co2_hev & co2_phev_) was made in order to avoid running _"Claudio's model for electric vehicles"_ on the server side and use directly a meta-model for both types of vehicles. Though, the Kriging meta-model fails to capture well the results for the electric / electrified vehicles, leading to an alternative approach, as explained below. 
