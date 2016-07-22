@@ -47,8 +47,8 @@ More specifically, the following steps have been performed (Commit: [16840ff](ht
 Ranges:
 
 | | Capacity [cc] | Power [kW] | Mass [kg] |
-| Segment |	min / max |	min / max |	min / max |
 | ------- | :-----: | :-----: | :-----: |
+| Segment |	min / max |	min / max |	min / max |
 | DT_MT |	799 /	4164 |	30 /	180 |	742.5 /	3105 |
 | DT_AT |	799 /	5934 |	30 /	368 |	718 /	3553.5 |
 | GNA_MT |	617 /	8277 |	22 /	493 |	498 /	2945.5 |
