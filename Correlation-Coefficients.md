@@ -75,9 +75,10 @@ It has to be noted that the PHEVs refer only to the charge sustaining mode, in w
 
 Bellow the main results of the exercise for the fleet analysis are given. More detailed results can be found [here](https://gist.github.com/stefanosts/4da603180d022eaa3da542c78e540060), while a further discussion of the results is yet to be made.
 
-**On the results bellow the clustering method of the [Affinity Propagation](http://scikit-learn.org/stable/auto_examples/cluster/plot_affinity_propagation.html#example-cluster-plot-affinity-propagation-py) is used. Samples for the calibration of the model are chosen after optimization which targets zero loss of registrations. Every time that the code is run results are affected due to a different choice of sample thus different clustering. A method to keep the samples constant needs yet to be found out.**
+**On the results bellow the clustering method of the [Affinity Propagation](http://scikit-learn.org/stable/auto_examples/cluster/plot_affinity_propagation.html#example-cluster-plot-affinity-propagation-py) is used. Samples for the calibration of the model are chosen after optimization which targets zero loss of registrations. Every time that the code is run results are affected due to a different choice of sample thus different clustering. A method to keep the samples constant needs yet to be defined.**
 
 CO2 vs Mass Fleet Lines for WLTP & NEDC
+
 _The functions for the trendlines need to be re-positioned to be clearly visible._
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/mass_co2_fleet_lines_gasolines.PNG)
