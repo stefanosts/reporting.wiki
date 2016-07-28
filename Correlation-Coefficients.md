@@ -36,6 +36,14 @@ The same approach with the one used for the [Green Driving Tool](https://github.
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/nedc_mini-phases.PNG)
 ![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/wltp_mini-phases.PNG)
 
+### Merge with the EEA Database & Calculation of Fleet Figures
+
+The target of the exercise is to use the results of the Parametric runs on the WEB database and merge those with the EEA database in order to derive an "assigned registrations number" for each row. The later can be used in order to calculate **fleet based correlation coefficients**, along with the **effect of the WLTP introduction in the Fleet line of CO2 Emissions vs. Mass**.  
+
+It has to be noted that, as compared with the previous paragraph, at a fleet level, the analysis is performed only for **conventional vehicles** - not electrics/electrified vehicles - and only for **gasoline and diesel** fuels since, as described in the GIST link bellow, those represent the vast majority of the European Fleet in 2015.
+
+The description of the main work and the code is available [here](https://gist.github.com/stefanosts/4da603180d022eaa3da542c78e540060), while the raw ipython file is located in the Dropbox folder **join_dbs**. On the section bellow, _"Fleet Analysis - Merging with EEA"_, there is a presentation of the main findings per different vehicle category.
+
 # Results
 
 ### Real Data
@@ -62,4 +70,19 @@ As it can be seen, the coefficients for hybrids are increasing with the size of 
 
 It has to be noted that the PHEVs refer only to the charge sustaining mode, in which the increase in CO2 of the WLTP is more or less compensated by the increased load due to the battery and by the increase need to recharge the battery in the NEDC with respect to WLTP (**WHY?**). A way to calculate the overall PHEV CO2, including the charge depleting part, still needs to be defined.
 
-~~Additionally, it can be seen from the figures for the HEVs, that there is might be an issue with the calculation of CO2. The two groups that are formulated on the graph do not concern fuel and/or gearbox type grouping.~~ _This was corrected by changes in the code._**WHAT WERE THE CHANGES??**
+
+### Fleet Analysis - Merging with EEA
+
+Bellow the main results of the exercise for the fleet analysis are given. More detailed results can be found [here](https://gist.github.com/stefanosts/4da603180d022eaa3da542c78e540060), while a further discussion of the results is yet to be made.
+
+**On the results bellow the clustering method of the [Affinity Propagation](http://scikit-learn.org/stable/auto_examples/cluster/plot_affinity_propagation.html#example-cluster-plot-affinity-propagation-py) is used. Samples for the calibration of the model are chosen after optimization which targets zero loss of registrations. Every time that the code is run results are affected due to a different choice of sample thus different clustering. A method to keep the samples constant needs yet to be found out.**
+
+CO2 vs Mass Fleet Lines for WLTP & NEDC
+_The functions for the trendlines need to be re-positioned to be clearly visible._
+
+![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/mass_co2_fleet_lines_gasolines.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/mass_co2_fleet_lines_diesels.PNG)
+
+Summary Results for Avg. and Fleet / Sales Weighted Emissions
+
+![](https://github.com/stefanosts/reporting/blob/master/images/correlation_coefs/fleet_emissions.PNG)
