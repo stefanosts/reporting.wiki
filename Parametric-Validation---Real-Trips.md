@@ -12,7 +12,7 @@ On top of that, the present exercise allows for a first estimation of the validi
 
 #Methodology
 
-Initially, since not all data required to run Parametric CO2MPAS are available, each car is "located" / identified in the Web Database, based on the vehicle characteristics that are described above. Data are then updated for the known masses and used as an input for the Parametric CO2MPAS runs.
+Initially, since not all data required to run Parametric CO2MPAS are available, each car is "located" / identified in the Web Database, based on the following vehicle characteristics: **_model, capacity, max power, fuel, transmission type, wheel drive and carbody_** (carbody of vehicle 3 is different that what is found on the web database). Data are then updated with the **_given test mass as the new reference mass_**, and used as an input for the Parametric CO2MPAS runs.
 
 The runs are performed for two different "scenarios":
 1. The known engine speed and temperature are provided as an input to the model; that way the error of the tool on the calculation of the engine power and then fuel consumption is assessed
