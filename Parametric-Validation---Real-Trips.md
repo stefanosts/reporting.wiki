@@ -18,6 +18,26 @@ The runs are performed for two different "scenarios":
 1. The known engine speed and temperature are provided as an input to the model; that way the error of the tool on the calculation of the engine power and then fuel consumption is assessed
 2. The engine speed and temperature are calculated by the model; the difference between these runs and those of "Scenario 1" provides an estimation of the error of the tool in the calculation of the engine speed and engine temperature and its effect on the fuel consumption and CO2 emissions.
 
-**To do: Add a scenario 3 and 4 when only one of the speed and temperature is provided, mainly in order to assess the error of the temperature model!**
+**To do: 
+1. Add a scenario 3 and 4 when only one of the speed and temperature is provided, mainly in order to assess the error of the temperature model!
+2. Present and analyze results for each of the previous scenarios!**
 
 #Results
+
+Some first results of the Parametric CO2MPAS runs are presented bellow. 
+
+The following results regard only **veh1** out of the four available, and only **one trip - and its repetitions**.
+
+### Results for one repetition of one trip
+
+![](https://github.com/stefanosts/reporting/blob/master/images/real_trips/engine_speed.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/real_trips/instantaneous_co2.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/real_trips/cummulative_co2.PNG)
+
+### Summary results for all repetitions of one trip
+
+![](https://github.com/stefanosts/reporting/blob/master/images/real_trips/summary.PNG)
+
+## Discussion
+
+To be filled.
