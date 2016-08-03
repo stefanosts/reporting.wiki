@@ -6,7 +6,14 @@ In the purpose section the reasoning behind the development of this tool is give
 
 # Purpose
 
+The main purpose of the present exercise is the development of a vehicle / fleet simulation tool which will be able to simulate, with a good accuracy, **fuel consumption and CO2 emissions from fleets**, both under **real life and test conditions**. The tool should be able to capture the effects of various scenarios - e.g. technology penetration scenarios, fleet composition scenarios, etc -, both qualitatively and quantitatively.
 
+Parametric CO2MPAS builds on the [Official CO2MPAS Model](https://co2mpas.io/), which allows the back-translation of a WLTP test to the equivalent NEDC CO2 emission value. Several studies describe the Official CO2MPAS Model, a few are provided here:
+
+- ...
+- ...
+
+The current exercise targets the expansion of the official tool's functionalities, mainly adding the capability of running simulations only with "parametric" - e.g. not arrays - input data, and thus by-passing the calibration steps. A detailed explanation of the previous, along with the definition of the additional inputs required to achieve that, is presented bellow. 
 
 # Methodology
 
