@@ -23,7 +23,7 @@ The current exercise targets the expansion of the official tool's functionalitie
 
 ## Input Data
 
-Bellow a table including all input data required is provided. 
+A full list including all input data required is provided [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Inputs).
 
 --> Provide some functions on the additional activities section / Provide details based on the ipython notebook
 
