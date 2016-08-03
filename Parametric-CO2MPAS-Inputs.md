@@ -23,6 +23,8 @@ The tables bellow summarize the main inputs / parameters used by Parametric CO2M
 | Velocity Profile | | km/hr, sec, - | Velocity, Time, Gears | times, velocities, gears |
 | Wheel Drive | 2WD or 4WD | - | | n_wheel_drive |
 
+<br><br><br>
+
 # Default Parameters
 
 | Name | Values | Units | Comments | Parameter | 
@@ -41,6 +43,8 @@ The tables bellow summarize the main inputs / parameters used by Parametric CO2M
 | Starting State of Charge | 80 | % | 99% when running NEDC | initial_state_of_charge |
 | Starting Temperature | 23 | oC | 25 when running NEDC | initial_temperature |
 | Temperature Increase when Engine is Off | 0 | oC | | temperature_increase_when_engine_off |
+
+<br><br><br>
 
 # Calculated / Derived Parameters
 
@@ -81,5 +85,43 @@ Engine parameters are calculated based on the engine type from the empirical fun
 @GEORGE WE NEED TO DEVELOP THAT. PLEASE PROVIDE SOME INFO TO ADD.
 
 ```
-test
+def get_co2_params_new(max_power, capacity, eng_type):
+    
+    params = {
+        'gasoline turbo': {
+                'a': 0.8882*max_power/capacity+0.377,
+                'b': -0.17988*(0.882*max_power/capacity+0.377)+0.0899,
+                'c': -0.06492*(-0.17988*(0.882*max_power/capacity+0.377)+0.0899)+0.000117,
+                'a2': -0.00266,
+                'b2': 0,
+                'l': -2.49882,
+                'l2': -0.0025,
+                't':2.7,
+                'trg': 85.,
+                },
+        'gasoline natural aspiration': {
+                'a': 0.8882*max_power/capacity+0.377,
+                'b': -0.17988*(0.882*max_power/capacity+0.377)+0.0899,
+                'c': -0.06492*(-0.17988*(0.882*max_power/capacity+0.377)+0.0899)+0.000117,
+                'a2': -0.00385,
+                'b2': 0,
+                'l': -2.14063,
+                'l2': -0.00286,
+                't': 2.7,
+                'trg': 85.,
+                },
+        'diesel': {
+                'a': -0.0005*max_power+0.438451,
+                'b': -0.26503*(-0.0005*max_power+0.43845)+0.12675,
+                'c': -0.08528*(-0.26503*(-0.0005*max_power+0.43845)+0.12675)+0.0003,
+                'a2': -0.0012,
+                'b2': 0,
+                'l': -1.55291,
+                'l2': -0.0076,
+                't': 2.7,
+                'trg': 85.,
+                }
+        }
+    
+    return params[eng_type]
 ```
