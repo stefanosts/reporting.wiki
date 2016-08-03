@@ -17,4 +17,45 @@ The current exercise targets the expansion of the official tool's functionalitie
 
 # Methodology
 
+## Main Structure of the Tool
+
+## Differences in the Sub-Models as compared to the Official CO2MPAS Tool
+
+## Additional Input Data 
+--> Provide some functions on the additional activities section / Provide details based on the ipython notebook
+
+### Road Loads
+--> Provide the link to the relevant section
+
 # Results
+
+A pool of X cars is used for the calibration / validation of the tool. The main characteristics of those cars are provided in the table bellow, while several additional data which are calibrated by the Official CO2MPAS tool are known.
+
+--> Provide a table with the cars.
+
+Bellow the various calibration / validation steps of the tool are described, along with the their main results and a short discussion. 
+
+--> Build an ipython for the analysis of the various steps / of the _run_database_measured_cars_results.xlsx
+
+## Running the Tool with the Full Set of Input Parameters
+
+The target of this step is to evaluate the error / the accuracy of the tool when the **different submodels & functions** - as compared with the Official Tool - are used. 
+
+In order to achieve that the complete set of parameters used by the tool are provided as an input - those parameters are defined after the simulation, calibration and prediction, of the pool of vehicles with the Official CO2MPAS Tool.
+
+## Running the Tool with the Main Set of Input Parameters plus the Road Loads
+
+At a second step, only the main set of parameters are used as an input, in addition with the road loads. This step targets the definition of the error introduced when the additional parameters of the Parametric Model are calculated as defined above, excluding the effect of the road loads definition.
+
+## Running the Tool with the Main Set of Input Parameters
+
+The third step of the validation, target the evaluation of the full error introduced when road loads are also calculated as defined above. 
+
+This step constitutes also the main validation of the new Parametric Tool as a complete and independent tool.
+
+## Validation using Real Trips Data
+
+--> Link to the relevant section
+
+## Summary
+
