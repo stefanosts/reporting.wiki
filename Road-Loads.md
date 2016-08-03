@@ -8,9 +8,10 @@ In order to achieve the previous various sources have been used:
 - _Addendum 82: Regulation No. 83, UNECE_
 - _The BOSCH Guide_
 - The draft document _"RL_transformation_formulas.doc"_
-- Various spreadsheets developed and used along the _WLTP/NEDC Correlation Exercise_ (e.g. AF's spreadsheet for the Calculation of Road Load Coefficients for WLTP derived from NEDC Road Loads).
+- Various spreadsheets developed and used along the _WLTP/NEDC Correlation Exercise_ (e.g. AF's spreadsheet for the Calculation of Road Load Coefficients for WLTP derived from NEDC Road Loads)
+- ... .
 
-# Methodology
+# Methodology / Intermediate Definitions & Explanations
 
 ## Definition of Masses
 
@@ -69,14 +70,6 @@ For the purposes of the present exercise C1 tyres of Energy Efficiency Class A a
 
 The **Delta Wheel Rolling Resistance** (DRR) which captures the effect of the different tyres / in the rolling resistance of the difference between the "best case" and the "worst case" cars within the same "category", is defined as `DRR = 0.0105 - 0.008`, _source: AF's spreadsheet_.
 
-## Definition of "physical" F0, F1, & F2
-
-The three functions bellow define the "physical" road loads which are later used for the calculation of the regulated road load coefficients.
-
-- `F0 = RM * WRR * 9.81` [N]
-- `F2 = 0.5 * 1.2 * Drag / 3.6^2` [N/(km/h)^2]
-- `F1 = -71.735 * F2 + 2.7609` [N/(km/h)], this function is derived from the measured cars and the known road load coefficients.
-
 ## Definition of Procedural Differences affecting Road Loads
 
 ### Pre-conditioning effect
@@ -102,31 +95,40 @@ A minimum tyre tread depth of 80% is to be considered for the WLTP test, while t
 
 During the WLTP test four rotating wheels are to be considered, while for the purpose of the NEDC tests only two rotating wheels are to be considered. The effect this has on the forces applied to the vehicle, defined as RI, shall be taken into account in accordance with the formulae: `RI = 1.015 / 1.03`.
 
+# Results / Road Loads Definitions
+
+## Definition of "physical" F0, F1, & F2
+
+The three functions bellow define the "physical" road loads which are later used for the calculation of the regulated road load coefficients.
+
+- `F0 = RM * WRR * 9.81` [N]
+- `F2 = 0.5 * 1.2 * Drag / 3.6^2` [N/(km/h)^2]
+- `F1 = -71.735 * F2 + 2.7609` [N/(km/h)], this function is derived from the measured cars and the known road load coefficients.
+
 ## Definition of NEDC Road Loads
 
-Starting from the physical coefficients F0, F1, F2, and taking into account the respective procedural differences we calculate the road load coeffients for NEDC as follows:
+Starting from the physical coefficients F0, F1, F2, and taking into account the respective procedural differences we calculate the road load coeffients for NEDC, along with the respective reference mass, as follows:
 
 - `F0N = (F0 - TTD) * TP * RI` [N]
 - `F2N = F2` [N/(km/h)^2]
-- `F1N = F1 / 2` [N/(km/h)], **GEORGE???????????????**.
+- `F1N = F1 / 2` [N/(km/h)], **GEORGE???????????????**
+- `RMN = RM` [kg].
 
 ## Definition of WLTP H Road Loads
 
-Starting from the NEDC coefficients F0N, F1N, F2N, and performing all correction in order to take into account the respective procedural differences we calculate the road load coeffients for WLTP High as follows:
+Starting from the NEDC coefficients F0N, F1N, F2N, and performing all correction in order to take into account the respective procedural differences we calculate the road load coeffients for WLTP High, along with the respective reference mass, as follows:
 
 - `F0H = (F0N + PCE + TTD) / RI / TP * (TMH / RM) + (DRR * TMH * 9.81)` [N]
 - `F2H = F2N / RI + (1.189 / 2 * DCDA / 3.6^2)` [N/(km/h)^2]
-- `F1H = F1N / RI` [N/(km/h)].
+- `F1H = F1N / RI` [N/(km/h)]
+- `RMH = TMH` [kg].
 
 ## Definition of WLTP L Road Loads
 
-Starting from the NEDC coefficients F0N, F1N, F2N, and performing all correction in order to take into account the respective procedural differences we calculate the road load coeffients for WLTP Low as follows:
+Starting from the NEDC coefficients F0N, F1N, F2N, and performing all correction in order to take into account the respective procedural differences we calculate the road load coeffients for WLTP Low, along with the respective reference mass, as follows:
 
 - `F0L = (F0N + PCE + TTD) / RI / TP * (TML / RM)` [N]
 - `F2L = F2N / RI` [N/(km/h)^2]
-- `F1L = F1N / RI` [N/(km/h)].
+- `F1L = F1N / RI` [N/(km/h)]
+- `RML = TML` [kg].
 
-
-
-
-# Results
