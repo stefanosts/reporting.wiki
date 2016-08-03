@@ -24,7 +24,7 @@ A list of the required vehicle masses for the calculation of the Road Loads is p
 
 ## Definition of Aerodynamic Drag
 
-The **Aerodynamic Drag** (Drag) is defined as `Drag = FA * Cw`.
+The **Aerodynamic Drag** (Drag) is defined as `Drag = FA * Cw`, where FA and Cw are defined as presented in the following paragraphs.
 
 ### Frontal Area
 
@@ -50,5 +50,12 @@ def Cw(c):
    return cw[c]
 ```
  
+## Definition of Wheel Rolling Resistance
+
+[B Regulation (EC) No 1222/2009 of the European Parliament and of the Council](http://www.etrma.org/uploads/Modules/Documentsmanager/20120530-reg-2009-1222-consolidated.pdf) defines the energy classes of the various tyres based on their rolling resistances:
+
+![](https://github.com/stefanosts/reporting/blob/master/images/road_loads/wheels_energy_classes.PNG)
+
+For the purposes of the present exercise C1 tyres of Energy Efficiency Class A are considered representative and thus the Wheel Rolling Resistance (WRR) is defined as equal to `WRR = 0.0065` [-].
 
 # Results
