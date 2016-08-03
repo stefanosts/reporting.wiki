@@ -21,7 +21,21 @@ The current exercise targets the expansion of the official tool's functionalitie
 
 ## Differences in the Sub-Models as compared to the Official CO2MPAS Tool
 
-## Additional Input Data 
+## Input Data
+
+Bellow a table including all input data required is provided. 
+
+| Name | Values | Comments |
+| ---- | ------ | -------- |
+| Fuel | | |
+| Aspiration Method | Turbo or Natural Aspiration | Turbo concerns all charging technologies |
+| Start Stop Technology | Yes or No | |
+| Dynamic Rolling Radius | | |
+| Wheel Drive | 2WD or 4WD | |
+| Reference Mass | | |
+
+
+ 
 --> Provide some functions on the additional activities section / Provide details based on the ipython notebook
 
 ### Road Loads
