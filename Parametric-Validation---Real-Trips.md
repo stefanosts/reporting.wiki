@@ -15,6 +15,7 @@ On top of that, the present exercise allows for a first estimation of the validi
 Initially, since not all data required to run Parametric CO2MPAS are available, each car is "located" / identified in the Web Database, based on the following vehicle characteristics: **_model, capacity, max power, fuel, transmission type, wheel drive and carbody_** (carbody of vehicle 3 is different that what is found on the web database). Data are then updated with the **_given test mass as the new reference mass_**, and used as an input for the Parametric CO2MPAS runs.
 
 The runs are performed for four different "scenarios":
+
 1. The known engine speed and temperature are provided as an input to the model; that way the error of the tool on the calculation of the engine power and then fuel consumption is assessed
 2. The engine speed and temperature are calculated by the model; the difference between these runs and those of "Scenario 1" provides an estimation of the error of the tool in the calculation of the engine speed and engine temperature and its effect on the fuel consumption and CO2 emissions
 3. The engine speed is provided as an input, while engine temperature is calculated
@@ -41,7 +42,7 @@ Some first results of the Parametric CO2MPAS runs are presented bellow.
 ![](https://github.com/stefanosts/reporting/blob/master/images/real_trips/summary.PNG)
 ![](https://github.com/stefanosts/reporting/blob/master/images/real_trips/errors.PNG) 
 
-## Discussion
+## Discussion - To be further developed
 
 Above we see some aggregate results for the various cars and trips. Overall we have a performance within the expected limits which provides a **promising perspective for further applications of CO2MPAS Parametric for real world emissions** simulations.
 
