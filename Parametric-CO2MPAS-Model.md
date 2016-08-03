@@ -1,7 +1,13 @@
 The present section provides a short description of the **_parametric CO2MPAS model_**, which can be found [here](https://github.com/stefanosts/co2mpas/tree/parametric).
 
-The **_parametric CO2MPAS model_** is based on the XXX version of CO2MPAS, while the main differences between the two models are described bellow.
+The **_parametric CO2MPAS model_** is based on the **v1.1.1 version of CO2MPAS** (_commit:_ [113b09b](https://github.com/JRCSTU/co2mpas/commit/113b09b23d1865aec74676eaf68d510e3009e159)), while the main differences between the two models are described bellow.
 
-Additionally, on the results section, the validation of the tool towards a pool of measured cars is presented. 
+In the purpose section the reasoning behind the development of this tool is given, while on the methodology section the tool is described highlighting the differences among the two models, the Parametric CO2MPAS model and the Official CO2MPAS model. Last, on the results section, the validation of the tool towards a pool of measured cars is presented. 
 
-To be filled.
+# Purpose
+
+
+
+# Methodology
+
+# Results
