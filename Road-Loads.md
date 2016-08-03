@@ -35,7 +35,9 @@ The **Delta Drag** (DCDA) which captures the effect in the drag of the differenc
 
 ### Frontal Area
 
-The Frontal Area (FA) of the vehicle is defined as `FA = W * H * 0.84`, where W represents the width [m] and H the height [m] of the vehicle. The factor 0.84 is an empirical factor used for the correction of the "dead" areas of the product of width and height, e.g. area between ground and vehicle's bottom side in-between the wheels, side areas between vehicle's sides and tips of mirrors, etc. This factor is provided [here](http://ecomodder.com/wiki/index.php/Vehicle_Coefficient_of_Drag_List), while it is validated also by an in-house exercise as it can be demonstrated [here]() (**TO BE DEFINED**, @Ankostis script on this definition, where is that?).
+The Frontal Area (FA) of the vehicle is defined as `FA = W * H * 0.84`, where W represents the width [m] and H the height [m] of the vehicle. 
+
+The factor 0.84 is an empirical factor used for the correction of the "dead" areas of the product of width and height, e.g. area between ground and vehicle's bottom side in-between the wheels, side areas between vehicle's sides and tips of mirrors, etc. This factor is provided [here](http://ecomodder.com/wiki/index.php/Vehicle_Coefficient_of_Drag_List), while it is validated also by an in-house exercise as it can be demonstrated [here]() (**TO BE DEFINED**, @Ankostis script on this definition, where is that?).
 
 ### Aerodynamic Coefficient
 
@@ -72,11 +74,57 @@ The **Delta Wheel Rolling Resistance** (DRR) which captures the effect of the di
 The three functions bellow define the "physical" road loads which are later used for the calculation of the regulated road load coefficients.
 
 - `F0 = RM * WRR * 9.81` [N]
-- `F2 = 0.5 * 1.2 * Drag / 3.6^2` [N/(km/h)]
-- `F1 = -71.735 * F2 + 2.7609` [N/(km/h)^2], this function is derived from the measured cars and the known road load coefficients.
+- `F2 = 0.5 * 1.2 * Drag / 3.6^2` [N/(km/h)^2]
+- `F1 = -71.735 * F2 + 2.7609` [N/(km/h)], this function is derived from the measured cars and the known road load coefficients.
 
+## Definition of Procedural Differences affecting Road Loads
 
+### Pre-conditioning effect
 
+In preparing the chassis-dynamometer for the execution of a type-approval test, the vehicle is pre-conditioned in order to reach similar conditions to those used in the coast-down test. The pre-conditioning procedure used in the WLTP test differs from that used for the purpose of NEDC so that, with equal road loads, the vehicle is considered subject to higher forces under the WLTP. That difference, defined as **Pre-conditioning Effect** (PCE) shall be set at **6 Newtons**, such as `PCE = 6` [N].
+
+### Tyre pressure
+
+According to the WLTP, the lowest tyre pressure for the vehicle test mass shall be used, while this is not specified in the NEDC. For the purpose of determining the tyre pressure to be taken into account for the purpose of calculating the NEDC road load, the tyre pressure shall, taking into account the different tyre pressure per vehicle axle, be the average between the two axles of the average between the minimum and the maximum tyre pressure permitted for the selected tyres on each axle for the NEDC reference mass of the vehicle. The calculation shall be carried out for both the "best case" vehicle / vehicle L and the "worst case" vehicle / vehicle H.
+
+For the purpose of the present exercise we define:
+- `Pmax = 3` [bar], is the average of the maximum tyre pressures of the selected tyres for the two axles; considered constant for both vehicles L and H
+- `Pmin = 2` [bar], is the average of the minimum tyre pressures of the selected tyres for the two axles; considered constant for both vehicles L and H,
+- `Pavg = (Pmax + Pmin) / 2` [bar], the average between the previous two.
+
+The corresponding effect in terms of resistance applied to the vehicle, defined as TP, shall be calculated using the following formulae: `TP = (Pavg / Pmin)^-0.4`, source: _RL_transformation_formulas document_.
+
+### Tyre Tread Depth
+
+A minimum tyre tread depth of 80% is to be considered for the WLTP test, while the minimum allowed tyre tread depth for the purpose of the NEDC test is to be considered as equal to 50% of the nominal value. This resutls in an average difference of 2mm in tread depth between the two procedures. The corresponding effect in terms of the resistance applied to the vehicle, defined as TTD, shall be determined for the purpose of the NEDC road load calculation in accordance with the following formulae: `TTD = 2 * 0.1 * RM * 9.81 / 1000`, source: _RL_transformation_formulas document_.
+
+### Inertia of Rotating Parts
+
+During the WLTP test four rotating wheels are to be considered, while for the purpose of the NEDC tests only two rotating wheels are to be considered. The effect this has on the forces applied to the vehicle, defined as RI, shall be taken into account in accordance with the formulae: `RI = 1.015 / 1.03`.
+
+## Definition of NEDC Road Loads
+
+Starting from the physical coefficients F0, F1, F2, and taking into account the respective procedural differences we calculate the road load coeffients for NEDC as follows:
+
+- `F0N = (F0 - TTD) * TP * RI` [N]
+- `F2N = F2` [N/(km/h)^2]
+- `F1N = F1 / 2` [N/(km/h)], **GEORGE???????????????**.
+
+## Definition of WLTP H Road Loads
+
+Starting from the NEDC coefficients F0N, F1N, F2N, and performing all correction in order to take into account the respective procedural differences we calculate the road load coeffients for WLTP High as follows:
+
+- `F0H = (F0N + PCE + TTD) / RI / TP * (TMH / RM) + (DRR * TMH * 9.81)` [N]
+- `F2H = F2N / RI + (1.189 / 2 * DCDA / 3.6^2)` [N/(km/h)^2]
+- `F1H = F1N / RI` [N/(km/h)].
+
+## Definition of WLTP L Road Loads
+
+Starting from the NEDC coefficients F0N, F1N, F2N, and performing all correction in order to take into account the respective procedural differences we calculate the road load coeffients for WLTP Low as follows:
+
+- `F0L = (F0N + PCE + TTD) / RI / TP * (TML / RM)` [N]
+- `F2L = F2N / RI` [N/(km/h)^2]
+- `F1L = F1N / RI` [N/(km/h)].
 
 
 
