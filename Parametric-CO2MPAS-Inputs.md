@@ -1,5 +1,7 @@
 The tables bellow summarize the main inputs / parameters used by Parametric CO2MPAS.
 
+You can find further information concerning the calculation of the unknown parameters (see bellow) in the relevant section, [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Inputs-Calculation). 
+
 # Raw Input Parameters
 
 | Name | Values | Units | Comments | Parameter | 
