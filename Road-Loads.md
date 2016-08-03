@@ -4,7 +4,7 @@ The present section describes the work performed in order to define a standard p
 
 A standard issue when trying to simulate a vehicle is the lack of available information concerning the definition of its road loads. The present work describes the various assumptions for the definition of a standardized process allowing the definition of both NEDC and WLPT road loads, starting from standard / easy to access characteristics of a vehicle.
 
-In order to achieve the previous various sources have been used:
+In order to achieve the previous, various sources have been used:
 - _Addendum 82: Regulation No. 83, UNECE_
 - _The BOSCH Guide_
 - The draft document _"RL_transformation_formulas.doc"_
@@ -15,7 +15,7 @@ In order to achieve the previous various sources have been used:
 
 ## Definition of Masses
 
-**To be cross-checked with the script for the preparation of the web database**
+--> **To be cross-checked with the script for the preparation of the web database**
 
 A list of the required vehicle masses for the calculation of the Road Loads is provided bellow:
 
