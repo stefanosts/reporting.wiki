@@ -53,3 +53,5 @@ The table bellow summarizes all inputs of Parametric CO2MPAS.
 | Auxiliaries Torque Loss | auxiliaries_torque_loss | 0.5 | Nm | |
 | Constant Angle Slope | angle_slope | 0 | radians | |
 | Velocity Profile | times, velocities, gears | | | |
+| Unladen Mass | unladen_mass | | kg | |
+| Mass in Running Order | running_order_mass | | kg | |
