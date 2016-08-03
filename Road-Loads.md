@@ -24,9 +24,31 @@ A list of the required vehicle masses for the calculation of the Road Loads is p
 
 ## Definition of Aerodynamic Drag
 
+The **Aerodynamic Drag** (Drag) is defined as `Drag = FA * Cw`.
+
 ### Frontal Area
 
-The Frontal Area (FA) of the vehicle is defined as `FA = W * H * 0.84`, where W represents the width [m] and H the height [m] of the vehicle. The factor 0.84 is an empirical factor used for the correction of the "dead" areas of the product of width and height, e.g. area between ground and vehicle's bottom side in-between the wheels, side areas between vehicle's sides and tips of mirrors, etc. More information on the definition of this factor can be found [here]() (**TO BE DEFINED**, @Ankostis script on this definition, where is that?).
+The Frontal Area (FA) of the vehicle is defined as `FA = W * H * 0.84`, where W represents the width [m] and H the height [m] of the vehicle. The factor 0.84 is an empirical factor used for the correction of the "dead" areas of the product of width and height, e.g. area between ground and vehicle's bottom side in-between the wheels, side areas between vehicle's sides and tips of mirrors, etc. This factor is provided [here](http://ecomodder.com/wiki/index.php/Vehicle_Coefficient_of_Drag_List), while it is validated also by an in-house exercise as it can be demonstrated [here]() (**TO BE DEFINED**, @Ankostis script on this definition, where is that?).
+
+### Aerodynamic Coefficient
+
+The Aerodynamic Coefficient (Cw) of the vehicle is provided by the following dictionary, based on the vehicles carbody type.
+
+These values are taken from the **BOSCH Guide XXX** and ammended in order to capture the effect of advanced aerodynamic design of modern cars - when it was judged that the minimum value does not well define modern cars another value has been picked from the defined range.
+
+```
+def Cw(c):
+   cw = {'cabriolet'     : 0.28,
+         'sedan'         : 0.27,
+         'hatchback'     : 0.3,
+         'stationwagon'  : 0.28,
+         'suv/crossover' : 0.35,
+         'mpv'           : 0.3,
+         'coupe'         : 0.27,
+         'pick-up'       : 0.4,
+         }
+   return cw[c]
+```
  
 
 # Results
