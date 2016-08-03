@@ -21,6 +21,11 @@ A list of the required vehicle masses for the calculation of the Road Loads is p
 - **Mass in Running Order** (MRO) is defined as in Article 2(4)(a) of Commission Regulation (EU) No 1230/2012.
 - **Reference Mass** (RM) is defined as `RM = MRO - 75 + 100` [kg]
 - **Max Permissible Mass** (MM), when not available is defined as `MM = RM + 500` [kg]
+- **Unladen Mass Min** (UMMin) is defined as `UMMin = RM - 100` [kg]
+- **Unladen Mass Max** (UMMax) is defined as `UMMax = UMMin + DUM` [kg], where `DUM = 0.00009 * UMMin^2 - 0.0364 * UMMin` [kg] (@GEORGE?????????)
+- **Laden Mass Max** (LM) is defined as equal to MM, `LM = MM` [kg]
+- **Test Mass High** (TMH) is calculated as `TMH = UMMax + 100 + 0.15 * (LM - UMMax - 100)` [kg] (source: AF's spreadsheet)
+- **Test Mass Low** (TML) is calculated as `TML = UMMim + 100 + 0.15 * (LM - UMMax - 100)` [kg] (source: AF's spreadsheet) 
 
 ## Definition of Aerodynamic Drag
 
@@ -57,5 +62,19 @@ def Cw(c):
 ![](https://github.com/stefanosts/reporting/blob/master/images/road_loads/wheels_energy_classes.PNG)
 
 For the purposes of the present exercise C1 tyres of Energy Efficiency Class A are considered representative and thus the Wheel Rolling Resistance (WRR) is defined as equal to `WRR = 0.0065` [-].
+
+## Definition of "physical" F0, F1, & F2
+
+The three functions bellow define the "physical" road loads which are later used for the calculation of the regulated road load coefficients.
+
+- `F0 = RM * WRR * 9.81` [N]
+- `F2 = 0.5 * 1.2 * Drag / 3.6^2` [N/(km/h)]
+- `F1 = -71.735 * F2 + 2.7609` [N/(km/h)^2], this function is derived from the measured cars and the known road load coefficients.
+
+
+
+
+
+
 
 # Results
