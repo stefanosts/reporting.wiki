@@ -1,6 +1,6 @@
 The tables bellow summarize the main inputs / parameters used by Parametric CO2MPAS.
 
-## Raw Input Parameters
+# Raw Input Parameters
 
 | Name | Values | Units | Comments | Parameter | 
 | ---- | ------ | ----- | -------- | --------- | 
@@ -23,7 +23,7 @@ The tables bellow summarize the main inputs / parameters used by Parametric CO2M
 | Velocity Profile | | km/hr, sec, - | Velocity, Time, Gears | times, velocities, gears |
 | Wheel Drive | 2WD or 4WD | - | | n_wheel_drive |
 
-## Default Parameters
+# Default Parameters
 
 | Name | Values | Units | Comments | Parameter | 
 | ---- | ------ | ----- | -------- | --------- | 
@@ -42,7 +42,11 @@ The tables bellow summarize the main inputs / parameters used by Parametric CO2M
 | Starting Temperature | 23 | oC | 25 when running NEDC | initial_temperature |
 | Temperature Increase when Engine is Off | 0 | oC | | temperature_increase_when_engine_off |
 
-## Calculated / Derived Parameters
+# Calculated / Derived Parameters
+
+The table bellow summarizes the parameters which are calculated from the pool of measured cars / based on empirical formulas before being used to the model. 
+
+Immediately after the table, the functions for the calculation of the main of those parameters are provided along with some comments. 
 
 | Name | Values | Units | Comments | Parameter | 
 | ---- | ------ | ----- | -------- | --------- | 
@@ -67,3 +71,15 @@ The tables bellow summarize the main inputs / parameters used by Parametric CO2M
 | Starting Current Demand | | A | Function of Capacity | start_demand |
 | Start Stop Activation Time | | sec | Function of Capacity | start_stop_activation_time |
 | Temperature Threshold | | oC | Thermostat Temperature - 5oC | temperature_threshold |
+
+## Functions
+
+### Engine Parameters
+
+Engine parameters are calculated based on the engine type from the empirical function bellow.
+
+@GEORGE WE NEED TO DEVELOP THAT. PLEASE PROVIDE SOME INFO TO ADD.
+
+```
+test
+```
