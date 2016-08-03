@@ -109,4 +109,65 @@ Details on the calculation of the road loads are provided in the section [Road L
 
 ## AT Models
 
-To be filled.
+The AT models are calculated as a function of the speed velocity ratios, via the models as defined bellow. The input of the get_at_models_funcs is a dataframe containing information on the calibrated models of all measured cars.
+```
+def get_at_models_funcs(db):
+    from co2mpas.functions.co2mpas_model.physical.gear_box.AT_gear import CMV
+    from co2mpas.functions.co2mpas_model.physical.gear_box.AT_gear import MVL
+    
+    db['cmv_'] = db.apply(lambda x: get_cmv_values(x['CMV']), axis=1)
+    db['mvl_'] = db.apply(lambda x: get_mvl_values(x['MVL']), axis=1)
+    db['vsr_'] = db['velocity_speed_ratios'].apply(lambda x: eval(x))
+    
+    db['cms_'] = db.apply(lambda x: calc_cms(x['cmv_'], x['vsr_']), axis=1)
+    db['msl_'] = db.apply(lambda x: calc_cms(x['mvl_'], x['vsr_']), axis=1)    
+    
+    cms = db['cms_'].values
+    msl = db['msl_'].values
+    
+    dl_cms, du_cms = _avg_limits(cms)
+    dl_msl, du_msl = _avg_limits(msl)
+    
+    _dls_cms = Spline(list(dl_cms.keys()), list(dl_cms.values()), k=1) 
+    _dus_cms = Spline(list(du_cms.keys())[1:], list(du_cms.values())[1:], k=1) 
+    _dls_msl = Spline(list(dl_msl.keys()), list(dl_msl.values()), k=1) 
+    _dus_msl = Spline(list(du_msl.keys())[1:], list(du_msl.values())[1:], k=1) 
+    
+    def _cms_mean(x):
+        return _dls_cms(x), _dus_cms(x)
+
+    def _msl_mean(x):
+        return _dls_msl(x), _dus_msl(x)
+    
+    def cms_to_cmv(stv):
+        dcmv = OrderedDict()
+        if 0 not in stv.keys(): stv[0] = 0
+        a = len(stv)
+        for k in np.arange(a):
+            l, u = _cms_mean(k)
+            if k == 0:
+                dcmv[k] = (0., 2.)
+            elif k != a-1:
+                dcmv[k] = (l/stv[k], u/stv[k])
+            else:
+                dcmv[k] = (l/stv[k], 10000.)
+        return CMV(dcmv)
+
+    def msl_to_mvl(stv):
+        dmvl = OrderedDict()
+        if 0 not in stv.keys(): stv[0] = 0
+        a = len(stv)
+        for k in np.arange(a):
+            if k not in stv.keys(): stv[k] = 0
+            l, u = _msl_mean(k)
+            if k == 0:
+                dmvl[k] = (0., 10.)
+            elif k != a-1:
+                dmvl[k] = (l/stv[k], u/stv[k])
+            else:
+                dmvl[k] = (l/stv[k], 10000.)
+        return MVL(dmvl)
+    
+    return cms_to_cmv, msl_to_mvl
+
+```
