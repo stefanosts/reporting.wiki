@@ -22,14 +22,16 @@ A list of the required vehicle masses for the calculation of the Road Loads is p
 - **Reference Mass** (RM) is defined as `RM = MRO - 75 + 100` [kg]
 - **Max Permissible Mass** (MM), when not available is defined as `MM = RM + 500` [kg]
 - **Unladen Mass Min** (UMMin) is defined as `UMMin = RM - 100` [kg]
-- **Unladen Mass Max** (UMMax) is defined as `UMMax = UMMin + DUM` [kg], where `DUM = 0.00009 * UMMin^2 - 0.0364 * UMMin` [kg] (@GEORGE?????????)
+- **Unladen Mass Max** (UMMax) is defined as `UMMax = UMMin + DUM` [kg], where `DUM = 0.00009 * UMMin^2 - 0.0364 * UMMin` [kg]  **- @GEORGE????????? -**
 - **Laden Mass Max** (LM) is defined as equal to MM, `LM = MM` [kg]
-- **Test Mass High** (TMH) is calculated as `TMH = UMMax + 100 + 0.15 * (LM - UMMax - 100)` [kg] (source: AF's spreadsheet)
-- **Test Mass Low** (TML) is calculated as `TML = UMMim + 100 + 0.15 * (LM - UMMax - 100)` [kg] (source: AF's spreadsheet) 
+- **Test Mass High** (TMH) is calculated as `TMH = UMMax + 100 + 0.15 * (LM - UMMax - 100)` [kg], _source: AF's spreadsheet_
+- **Test Mass Low** (TML) is calculated as `TML = UMMim + 100 + 0.15 * (LM - UMMax - 100)` [kg], _source: AF's spreadsheet_.
 
 ## Definition of Aerodynamic Drag
 
 The **Aerodynamic Drag** (Drag) is defined as `Drag = FA * Cw`, where FA and Cw are defined as presented in the following paragraphs.
+
+The **Delta Drag** (DCDA) which captures the effect in the drag of the difference between the "best case" and the "worst case" cars within the same "category", is defined as `DCDA = 2 * 0.04`, _source: AF's spreadsheet_.
 
 ### Frontal Area
 
@@ -62,6 +64,8 @@ def Cw(c):
 ![](https://github.com/stefanosts/reporting/blob/master/images/road_loads/wheels_energy_classes.PNG)
 
 For the purposes of the present exercise C1 tyres of Energy Efficiency Class A are considered representative and thus the Wheel Rolling Resistance (WRR) is defined as equal to `WRR = 0.0065` [-].
+
+The **Delta Wheel Rolling Resistance** (DRR) which captures the effect of the different tyres / in the rolling resistance of the difference between the "best case" and the "worst case" cars within the same "category", is defined as `DRR = 0.0105 - 0.008`, _source: AF's spreadsheet_.
 
 ## Definition of "physical" F0, F1, & F2
 
