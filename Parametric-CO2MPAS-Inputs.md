@@ -50,7 +50,7 @@ The tables bellow summarize the main inputs / parameters used by Parametric CO2M
 
 The table bellow summarizes the parameters which are calculated from the pool of measured cars / based on empirical formulas before being used to the model. 
 
-Immediately after the table, the functions for the calculation of the main of those parameters are provided along with some comments. 
+The functions for the calculation of the main of those parameters are provided in the relevant section along with some comments, [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Inputs-Calculation). 
 
 | Name | Values | Units | Comments | Parameter | 
 | ---- | ------ | ----- | -------- | --------- | 
@@ -75,58 +75,3 @@ Immediately after the table, the functions for the calculation of the main of th
 | Starting Current Demand | | A | Function of Capacity | start_demand |
 | Start Stop Activation Time | | sec | Function of Capacity | start_stop_activation_time |
 | Temperature Threshold | | oC | Thermostat Temperature - 5oC | temperature_threshold |
-
-<br>
-
-## Functions
-
-### Engine Parameters
-
-Engine parameters are calculated based on the engine type from the empirical function bellow.
-
-@GEORGE WE NEED TO DEVELOP THAT. PLEASE PROVIDE SOME INFO TO ADD.
-
-```
-def get_co2_params_new(max_power, capacity, eng_type):
-    
-    params = {
-        'gasoline turbo': {
-                'a': 0.8882*max_power/capacity+0.377,
-                'b': -0.17988*(0.882*max_power/capacity+0.377)+0.0899,
-                'c': -0.06492*(-0.17988*(0.882*max_power/capacity+0.377)+0.0899)+0.000117,
-                'a2': -0.00266,
-                'b2': 0,
-                'l': -2.49882,
-                'l2': -0.0025,
-                't':2.7,
-                'trg': 85.,
-                },
-        'gasoline natural aspiration': {
-                'a': 0.8882*max_power/capacity+0.377,
-                'b': -0.17988*(0.882*max_power/capacity+0.377)+0.0899,
-                'c': -0.06492*(-0.17988*(0.882*max_power/capacity+0.377)+0.0899)+0.000117,
-                'a2': -0.00385,
-                'b2': 0,
-                'l': -2.14063,
-                'l2': -0.00286,
-                't': 2.7,
-                'trg': 85.,
-                },
-        'diesel': {
-                'a': -0.0005*max_power+0.438451,
-                'b': -0.26503*(-0.0005*max_power+0.43845)+0.12675,
-                'c': -0.08528*(-0.26503*(-0.0005*max_power+0.43845)+0.12675)+0.0003,
-                'a2': -0.0012,
-                'b2': 0,
-                'l': -1.55291,
-                'l2': -0.0076,
-                't': 2.7,
-                'trg': 85.,
-                }
-        }
-    
-    return params[eng_type]
-```
-
-###
-### AT Models
