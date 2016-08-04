@@ -1,5 +1,7 @@
 The present section provides the main functions for the calculation of the unknown parameters for running Parametric CO2MPAS, as they are defined in the section [Parametric CO2MPAS Inputs](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Inputs).
 
+A "draft" / preliminary analysis of the various correlations can be found [here](https://gist.github.com/stefanosts/1ea1a8fb638dccab43db15374e5095cd), while bellow the final functions used are described.
+
 ## Engine Parameters
 
 Engine parameters are calculated based on the engine type from the empirical function bellow.
