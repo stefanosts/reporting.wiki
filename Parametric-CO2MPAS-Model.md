@@ -57,7 +57,7 @@ This step constitutes also the main validation of the new Parametric Tool as a c
 
 ## Validation using Real Trips Data
 
---> Link to the relevant section
+A first approach towards validating Parametric CO2MPAS on real world emissions is described in the section [Parametric Validation Real Trips](https://github.com/stefanosts/reporting/wiki/Parametric-Validation---Real-Trips), while the ipython / gist with the detailed description of the work is provided [here]() (_Link not available, confidential data!_).
 
 ## Summary
 
