@@ -67,6 +67,7 @@ The functions for the calculation of the main of those parameters are provided i
 | Engine Thermostat Temperature | | oC | From Engine Parameters | engine_thermostat_temperature |
 | Fuel Carbon Content | | gCO2/gFuel | Function of Fuel | fuel_carbon_content |
 | Fuel Heating Value | | kJ/kg | Function of Fuel | engine_fuel_lower_heating_value |
+| Gear-shifting Array | | - | Calculated by the [WLTP Tool](https://github.com/JRCSTU/wltp) | gears |
 | Idle Fuel Consumption | | gr/sec | Function of Capacity | engine_idle_fuel_consumption |
 | Idle Speed | | RPM | Function of Capacity | idle_engine_speed_median |
 | Max Battery Charging Current | | A | Function of Capacity | max_battery_charging_current |
