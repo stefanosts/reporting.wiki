@@ -109,6 +109,10 @@ All data which are a function of the engine capacity are calculated on the basis
 
 Details on the calculation of the road loads are provided in the section [Road Loads](https://github.com/stefanosts/reporting/wiki/Road-Loads).
 
+## Gear-shifting Array
+
+The calculation of the gear-shifting for manual cars is based on the **WLTP Tool** which can be found [here](https://github.com/JRCSTU/wltp).
+
 ## AT Models
 
 The AT models are calculated as a function of the speed velocity ratios, via the models as defined bellow. The input of the get_at_models_funcs is a dataframe containing information on the calibrated models of all measured cars.
