@@ -21,6 +21,10 @@ The current exercise targets the expansion of the official tool's functionalitie
 
 ## Differences in the Sub-Models as compared to the Official CO2MPAS Tool
 
+### Thermal Model
+
+The temperature calculation model used in the Parametric CO2MPAS, is available [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Thermal-Model).
+
 ## Input Data
 
 A full list including all input data required is provided [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Inputs), while the calculation of the unknown parameters and some discussion is provided [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Inputs-Calculation). 
@@ -60,4 +64,3 @@ This step constitutes also the main validation of the new Parametric Tool as a c
 A first approach towards validating Parametric CO2MPAS on real world emissions is described in the section [Parametric Validation Real Trips](https://github.com/stefanosts/reporting/wiki/Parametric-Validation---Real-Trips), while the ipython / gist with the detailed description of the work is provided [here]() (_Link not available, confidential data!_).
 
 ## Summary
-
