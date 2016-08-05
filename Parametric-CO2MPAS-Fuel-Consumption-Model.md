@@ -14,9 +14,17 @@ Sources:
 - [X. Wei, Modeling and control of a hybrid electric drivetrain for optimum fuel economy performance and driveability, PhD dissertation, Ohio State university, 2004](https://etd.ohiolink.edu/rws_etd/document/get/osu1095960915/inline)
 - [Yuan Zou et al., Optimal Sizing and Control Strategy Design for Heavy Hybrid Electric Truck,  Mathematical Problems in Engineering, Volume 2012, Article ID 404073](http://www.hindawi.com/journals/mpe/2012/404073/)
 
-<br>
-***
+## Inputs
 
+| Name | Units | Source / Comments | Parameter |
+| ---- | ----- | ----------------- | --------- |
+
+
+## Outputs
+
+**CO2 Emissions [g/sec]** / co2_emissions
+
+## Source Code
 Bellow the main raw python function is provided.
 
 ```
