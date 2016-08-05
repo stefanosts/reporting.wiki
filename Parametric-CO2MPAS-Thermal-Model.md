@@ -22,7 +22,9 @@ and the different constants are provided either as an input to the model or calc
 | ---- | ----- | ----------------- | --------- |
 
 
-## Outputs: Engine Coolant Temperature [oC] / engine_coolant_temperatures
+## Outputs
+
+**Engine Coolant Temperature [oC]** / engine_coolant_temperatures
 
 ## Source Code
 
