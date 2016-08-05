@@ -159,15 +159,52 @@ def calculate_cold_start_speeds_delta(
 
 # Clutch Model / Torque Converter Model
 
+Both models are "disabled" on Parametric CO2MPAS, and they return zeros as output.
+
 ## Inputs
 
 | Name | Units | Source / Comments | Parameter |
 | ---- | ----- | ----------------- | --------- |
-| Engine Status | - | On/Off - Calculated by Start/Stop Model | on_engine |
 
 ## Output
 
-**Engine Status [-]** / on_engine
+**Delta Speeds Clutch / Torque Converter [RPM]** / clutch_tc_speeds_delta 
+
+## Source Code
+
+```
+def define_clutch_prediction_model_parametric():
+
+    def no_clutch(X):
+        return np.zeros(X.shape[0])
+
+    return no_clutch, (0, 0)
+
+def predict_clutch_speeds_delta(clutch_model, clutch_phases, accelerations):
+
+    delta = np.zeros_like(accelerations, dtype=float)
+    X = np.array([accelerations[clutch_phases]]).T
+    delta[clutch_phases] = clutch_model(X)
+
+    return delta
+
+
+
+def define_torque_converter_model_parametric():
+    
+    def no_torque_converter(X):
+        return np.zeros(X.shape[0])
+
+    return no_torque_converter
+
+def predict_torque_converter_speeds_delta(
+        torque_converter_model, accelerations, velocities, gear_box_speeds_in,
+        gears):
+
+    X = np.array([accelerations, velocities, gear_box_speeds_in, gears]).T
+
+    return torque_converter_model(X)
+```
 
 ***
 ## Engine Power
