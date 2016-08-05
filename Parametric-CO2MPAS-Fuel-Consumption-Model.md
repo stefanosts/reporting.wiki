@@ -1,4 +1,9 @@
-The Fuel Consumption Model of the Parametric CO2MPAS is based on the **Extended Willans Lines Model** and is physically represented as follows
+The Fuel Consumption Model of the Parametric CO2MPAS is based on the **Extended Willans Lines Model** and is physically represented as follows:
+
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/fuel_cons/fc1.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/fuel_cons/fc2.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/fuel_cons/fc3.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/fuel_cons/fc4.PNG)
 
 
 Source:
