@@ -32,6 +32,7 @@ You can find further information concerning the calculation of the unknown param
 | Name | Values | Units | Comments | Parameter | 
 | ---- | ------ | ----- | -------- | --------- | 
 | Air Density | 1.2 | kg/m3 | | air_density |
+| Auxiliaries Power Loss | 0 | kW | | auxiliaries_power_loss |
 | Auxiliaries Torque Loss | 0.5 | Nm | | auxiliaries_torque_loss |
 | Balance State of Charge | 80 | % | | state_of_charge_balance |
 | Balance Window State of Charge | 1 | % | | state_of_charge_balance_window |
