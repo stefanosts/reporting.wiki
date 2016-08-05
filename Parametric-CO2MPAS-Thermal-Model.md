@@ -2,11 +2,11 @@ The temperature calculation of the Parametric CO2MPAS model is based on the ener
 
 The main function is separated on the cold and hot phases of the cycle and it is physically expressed as:
 
-- **Cold Phase**
+**Cold Phase**
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/parametric/thermal/thermal1.PNG) 
 
-- **Hot Phase**
+**Hot Phase**
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/parametric/thermal/thermal2.PNG)
 
