@@ -109,7 +109,7 @@ All data which are a function of the engine capacity are calculated on the basis
 
 Details on the calculation of the road loads are provided in the section [Road Loads](https://github.com/stefanosts/reporting/wiki/Road-Loads).
 
-## Gear-shifting Array
+## Gear-shifting
 
 The calculation of the gear-shifting for manual cars is based on the **WLTP Tool** which can be found [here](https://github.com/JRCSTU/wltp).
 
