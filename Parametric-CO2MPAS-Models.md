@@ -17,7 +17,32 @@
 ## Source Code
 
 ```
+def calculate_engine_speeds_out_hot(
+        gear_box_speeds_in, on_engine, idle_engine_speed):
 
+    s = gear_box_speeds_in.copy()
+
+    s[np.logical_not(on_engine)] = 0
+
+    s[on_engine & (s < idle_engine_speed[0])] = idle_engine_speed[0]
+
+    return s
+
+def calculate_engine_speeds_out(
+        on_engine, idle_engine_speed, engine_speeds_out_hot, *delta_speeds):
+
+    speeds = engine_speeds_out_hot.copy()
+    s = speeds[on_engine]
+    for delta in delta_speeds:
+        s += delta[on_engine]
+
+    dn = idle_engine_speed[0]
+
+    s[s < dn] = dn
+
+    speeds[on_engine] = s
+
+    return speeds
 ```
 
 ***
