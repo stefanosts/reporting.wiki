@@ -16,9 +16,15 @@ The main function is separated on the cold and hot phases of the cycle and it is
 
 and the different constants are provided either as an input to the model or calculated by empirical functions.
 
-<br>
+## Inputs
 
-***
+| Name | Units | Source / Comments | Parameter |
+| ---- | ----- | ----------------- | --------- |
+
+
+## Outputs: Engine Coolant Temperature [oC] / engine_coolant_temperatures
+
+## Source Code
 
 Bellow, the main python function for the calculation of the temperature is provided.
 
