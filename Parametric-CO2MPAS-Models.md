@@ -62,7 +62,8 @@ def calculate_engine_speeds_out(
 
 ## Output
 
-**Engine Status [-]** / on_engine
+- **Engine Status [-]** / on_engine
+- **Engine Starts [-]** / engine_starts
 
 ## Source Code
 
@@ -96,6 +97,10 @@ def predict_on_engine_parametric(model, times, velocities,
     on_engine = clear_fluctuations(times, on_engine, TIME_WINDOW)
 
     return np.array(on_engine, dtype=bool)
+
+def identify_engine_starts(on_engine):
+    return np.append(np.diff(np.array(on_engine, dtype=int)) > 0, False)
+
 ```
 
 ***
