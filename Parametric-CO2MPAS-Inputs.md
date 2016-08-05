@@ -42,6 +42,7 @@ You can find further information concerning the calculation of the unknown param
 | Delta Speed Cold | 50 | RPM | | delta_speed_cold |
 | Eco Mode for ATs | True | - | | eco_mode |
 | Energy Recuperation System | 1 | - | | has_energy_recuperation |
+| Full Load Curve | table | - | | full_load_curve |
 | Heat to Engine Ratio | 0.35 | - | | heat_to_engine |
 | Starting State of Charge | 80 | % | 99% when running NEDC | initial_state_of_charge |
 | Starting Temperature | 23 | oC | 25 when running NEDC | initial_temperature |
