@@ -60,7 +60,7 @@ def calculate_engine_speeds_out(
 | Gear-shifting | - | Calculated by Gearbox Model | gears |
 | Gearbox Type | - | Input | gear_box_type |
 
-## Output
+## Outputs
 
 - **Engine Status [-]** / on_engine
 - **Engine Starts [-]** / engine_starts
