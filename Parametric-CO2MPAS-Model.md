@@ -36,26 +36,25 @@ Parametric CO2MPAS is focusing on the **prediction** parts, neglecting mainly th
 
 Parametric CO2MPAS main inputs are provided in the table bellow.
 
-| Name | Values | Units | Comments | Parameter | 
-| ---- | ------ | ----- | -------- | --------- | 
-| Aspiration Method | Turbo or Natural Aspiration | - | Turbo concerns all charging technologies | engine_is_turbo |
-| Cycle Type | WLTP or NEDC | - | | cycle_type |
-| Dynamic Rolling Radius | | mm | | r_dynamic |
-| Engine Capacity | | cc | | engine_capacity | 
-| Final Drive Ratio | | - | | final_drive_ratio |
-| Fuel | | - | | fuel_type |
-| Gear Box Ratios | | - | | gear_box_ratios |
-| Gear Box Type | manual or automatic | - | | gear_box_type |
-| Mass in Running Order | | kg | | running_order_mass |
-| Nominal Power | | kW | | engine_max_power |
-| Nominal Speed | | RPM | | engine_max_speed_at_max_power |
-| Nominal Torque | | Nm | | engine_max_torque |
-| Reference Mass | | kg | | vehicle_mass |
-| Start Stop Technology | | - | | has_start_stop |
-| Stroke | | mm | | engine_stroke |
-| Unladen Mass | | kg | | unladen_mass |
-| Velocity Profile | | km/hr, sec, - | Velocity, Time, Gears | times, velocities, gears |
-| Wheel Drive | 2WD or 4WD | - | | n_wheel_drive |
+| Name | Values | Units | Comments | 
+| ---- | ------ | ----- | -------- | 
+| Aspiration Method | Turbo or Natural Aspiration | - | Turbo concerns all charging technologies | 
+| Dynamic Rolling Radius | | mm | | 
+| Engine Capacity | | cc | | 
+| Final Drive Ratio | | - | | 
+| Fuel | | - | | 
+| Gear Box Ratios | | - | | 
+| Gear Box Type | manual or automatic | - | | 
+| Mass in Running Order | | kg | | 
+| Nominal Power | | kW | | 
+| Nominal Speed | | RPM | |
+| Nominal Torque | | Nm | | 
+| Reference Mass | | kg | | 
+| Start Stop Technology | | - | | 
+| Stroke | | mm | | 
+| Unladen Mass | | kg | | 
+| Velocity Profile | | km/hr, sec, - | Velocity, Time, Gears | 
+| Wheel Drive | 2WD or 4WD | - | | 
  
 A full list including all input data required is provided [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Inputs), while the calculation of the unknown parameters and some discussion is provided [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Inputs-Calculation). 
 
