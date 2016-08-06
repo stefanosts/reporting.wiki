@@ -40,7 +40,7 @@ The description of the work performed for the definition of the Road Loads is av
 
 ## Sub-Models
 
-The main two models of the CO2MPAS tool concern the fuel consumption / co2 emissions calculation and the temperature calculation. The basics of the two models can be found bellow, while a list of the additional models is available [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Sub-Models).
+The main two models of the CO2MPAS tool concern the fuel consumption / co2 emissions calculation and the temperature calculation. The basics of the two models, along with a list of the additional models, can be found bellow.
 
 ### Fuel Consumption Model
 
@@ -77,6 +77,16 @@ The main function is separated on the cold and hot phases of the cycle and it is
 and the different constants are provided either as an input to the model or calculated by empirical functions.
 
 A more detailed description of the temperature calculation model used in the Parametric CO2MPAS, is available [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Thermal-Model).
+
+### Additional Models
+
+- [Engine Speed Model](https://github.com/stefanosts/reporting/wiki/Engine-Speed-Model)
+- [Engine Power Model](https://github.com/stefanosts/reporting/wiki/Engine-Power-Model)
+- [Gearbox Model](https://github.com/stefanosts/reporting/wiki/Gearbox-Model)
+- [Start / Stop Model](https://github.com/stefanosts/reporting/wiki/Start-Stop-Model)
+- [Cold Start Model](https://github.com/stefanosts/reporting/wiki/Cold-Start-Model)
+- [Electrics Model](https://github.com/stefanosts/reporting/wiki/Electrics-Model)
+
 
 # Results
 
