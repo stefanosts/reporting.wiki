@@ -12,6 +12,7 @@ Parametric CO2MPAS builds on the [Official CO2MPAS Model](https://co2mpas.io/), 
 
 - ...
 - ...
+- ...
 
 The current exercise targets the expansion of the official tool's functionalities, mainly adding the capability of running simulations only with "parametric" - e.g. not arrays - input data, and thus by-passing the calibration steps. A detailed explanation of the previous, along with the definition of the additional inputs required to achieve that, is presented bellow. 
 
@@ -19,11 +20,15 @@ The current exercise targets the expansion of the official tool's functionalitie
 
 ## Main Structure of the Tool
 
-## Differences in the Sub-Models as compared to the Official CO2MPAS Tool
+Bellow you can see the main structure of the Official CO2MPAS tool.
 
-### Thermal Model
+--> provide visual.
 
-The temperature calculation model used in the Parametric CO2MPAS, is available [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Thermal-Model).
+Parametric CO2MPAS is focusing on the XXXX parts, neglecting mainly the calibration steps. The following visual presents the main structure of the Parametric CO2MPAS.
+
+--> provide visual.
+
+--> talk about the perturbations on the temperature.
 
 ## Input Data
 
@@ -32,6 +37,46 @@ A full list including all input data required is provided [here](https://github.
 ### Road Loads
 
 The description of the work performed for the definition of the Road Loads is available in the [Road Loads](https://github.com/stefanosts/reporting/wiki/Road-Loads) section.
+
+## Sub-Models
+
+The main two models of the CO2MPAS tool concern the fuel consumption / co2 emissions calculation and the temperature calculation. The basics of the two models can be found bellow, while a list of the additional models is available [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Sub-Models).
+
+### Fuel Consumption Model
+
+The Fuel Consumption Model of the Parametric CO2MPAS is based on the **Extended Willans Lines Model** and is physically represented as follows:
+
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/fuel_cons/fc1.PNG)
+
+, where:
+
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/fuel_cons/fc2.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/fuel_cons/fc3.PNG)
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/fuel_cons/fc4.PNG)
+
+A more detailed description is available [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Fuel-Consumption-Model).
+
+### Thermal Model
+
+The temperature calculation of the Parametric CO2MPAS model is based on the energy equilibrium between the heat produced by the combustion of fuel and the various thermal losses, e.g. exhaust gases, temperature increase of engine body, cooling, etc.
+
+The main function is separated on the cold and hot phases of the cycle and it is physically expressed as:
+
+**Cold Phase**
+
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/thermal/thermal1.PNG) 
+
+**Hot Phase**
+
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/thermal/thermal2.PNG)
+
+, where
+
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/thermal/thermal3.PNG)  
+
+and the different constants are provided either as an input to the model or calculated by empirical functions.
+
+A more detailed description of the temperature calculation model used in the Parametric CO2MPAS, is available [here](https://github.com/stefanosts/reporting/wiki/Parametric-CO2MPAS-Thermal-Model).
 
 # Results
 
