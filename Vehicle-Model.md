@@ -5,7 +5,7 @@
 | Road Loads | - | Parametric Calculated Input | road_loads |
 | Velocity Profile | km/hr, sec | Input | velocities, times |
 | Angle Slope | radians | Default Input | angle_slope |
-| Dyno Axes | - | Input | n_dyno_axis |
+| Cycle Type | - | Input | cycle_type |
 
 ## Outputs
 
@@ -29,6 +29,15 @@ def calculate_velocity_resistances(f1, velocities):
 
 def calculate_climbing_force(vehicle_mass, angle_slope):
     return vehicle_mass * 9.81 * sin(angle_slope)
+
+def select_default_n_dyno_axes(cycle_type):
+
+    _dyno_axes = {
+        'WLTP': 2,
+        'NEDC': 1
+    }
+
+    return _dyno_axes.get(cycle_type.upper(), 2)
 
 def select_inertial_factor(n_dyno_axes):
     return 1.5 * n_dyno_axes
