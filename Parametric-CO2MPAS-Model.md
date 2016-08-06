@@ -110,6 +110,10 @@ A more detailed description of the temperature calculation model used in the Par
 - [Start / Stop Model](https://github.com/stefanosts/reporting/wiki/Start-Stop-Model)
 - [Cold Start Model](https://github.com/stefanosts/reporting/wiki/Cold-Start-Model)
 - [Electrics Model](https://github.com/stefanosts/reporting/wiki/Electrics-Model)
+- [Final Drive Model](https://github.com/stefanosts/reporting/wiki/Final-Drive-Model)
+- [Vehicle Model](https://github.com/stefanosts/reporting/wiki/Vehicle-Model)
+- [Wheels Model](https://github.com/stefanosts/reporting/wiki/Wheels-Model)
+
 
 
 # Results
