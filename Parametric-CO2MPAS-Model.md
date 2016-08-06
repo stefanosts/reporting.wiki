@@ -22,9 +22,11 @@ The current exercise targets the expansion of the official tool's functionalitie
 
 Bellow you can see the main structure of the Official CO2MPAS tool.
 
---> provide visual.
+**Official CO2MPAS Structure**
 
-Parametric CO2MPAS is focusing on the XXXX parts, neglecting mainly the calibration steps. The following visual presents the main structure of the Parametric CO2MPAS.
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/co2mpas_official.PNG)
+
+Parametric CO2MPAS is focusing on the **prediction** parts, neglecting mainly the **calibration** and **inputs "combination"** steps. The following visual presents the main structure of the Parametric CO2MPAS.
 
 --> provide visual.
 
