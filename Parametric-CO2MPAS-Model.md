@@ -20,17 +20,13 @@ The current exercise targets the expansion of the official tool's functionalitie
 
 ## Main Structure of the Tool
 
-Bellow you can see the main structure of the Official CO2MPAS tool.
+The following visual presents the main outline of the Parametric CO2MPAS structure.
 
-**Official CO2MPAS Structure**
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline.png)
 
-![](https://github.com/stefanosts/reporting/blob/master/images/parametric/co2mpas_official.PNG)
+### CO2MPAS Official 
 
-Parametric CO2MPAS is focusing on the **prediction** parts, neglecting mainly the **calibration** and **inputs "combination"** steps. The following visual presents the main structure of the Parametric CO2MPAS.
-
---> provide visual.
-
---> talk about the perturbations on the temperature.
+As a reference, the main structure of the official CO2MPAS tool can be found [here](https://co2mpas.io/explanation.html), whereas it has to be noted that the Parametric CO2MPAS is focusing on the **prediction** parts, neglecting mainly the **calibration** and **inputs "combination"** steps.
 
 ## Input Data
 
