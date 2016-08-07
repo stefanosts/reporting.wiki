@@ -50,9 +50,7 @@ The calculation starts from the velocity profile, and respecting the energy / po
 
 The **Engine** model includes the various sub-models related to the calculation of the speed, power, temperature and fuel consumption, starting from the engine's output speed and power towards the drivetrain.
 
-In order to calculate the cold start effect, along with the fuel consumption, the engine coolant temperature is required.  
-
-Here two options are available:
+In order to calculate the cold start effect, along with the fuel consumption, the engine coolant temperature is required. Here two options are available:
 
 1. Run the whole calculation in a loop, performing the calculation for each time step,
 2. Keep a **(semi-)vectorial approach** (--> double check that no loops are present), and use the [perturbations method](https://en.wikipedia.org/wiki/Perturbation_theory), starting from a constant temperature profile.
