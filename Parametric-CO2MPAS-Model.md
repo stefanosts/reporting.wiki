@@ -22,7 +22,30 @@ The current exercise targets the expansion of the official tool's functionalitie
 
 The following visual presents the main outline of the Parametric CO2MPAS structure.
 
-![](https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline.png)
+<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline.png" width="480">
+
+The tool is structured on three different steps, as further described in the following three paragraphs.
+
+### Step 1: Inputs
+
+The **Inputs** part of the tool starts from the raw inputs provided from the user and goes towards the complete pool of input data used in the various Parametric CO2MPAS sub-models. A comprehensive analysis of the **Inputs** part can be found in the relative section bellow.
+
+**The Inputs Model**
+<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline.png" width="480">
+
+### Step 2: Drivetrain
+
+The **Drivetrain** part of the Parametric CO2MPAS includes the various sub-models of the vehicle's drivetrain, **excluding the engine**. 
+
+The calculation starts from the velocity profile, and respecting the energy / power equilibriums in the various steps goes **backwards** from the forces applied to the vehicle and the wheels, to the final drive, the gearbox, (the clutch / torque converter), up to the output of the engine.
+
+**The Drivetrain Model**
+<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline_drivetrain.png" width="480">
+  
+### Step 3: Engine
+
+**The Engine Model / The Perturbations Model**
+<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline_drivetrain.png" width="480">
 
 ### CO2MPAS Official 
 
