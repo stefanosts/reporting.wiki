@@ -22,6 +22,8 @@ The current exercise targets the expansion of the official tool's functionalitie
 
 The following visual presents the main outline of the Parametric CO2MPAS structure.
 
+**Parametric CO2MPAS Outline**
+
 <img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline.png" width="480">
 
 The tool is structured on three different steps, as further described in the following three paragraphs.
@@ -31,7 +33,8 @@ The tool is structured on three different steps, as further described in the fol
 The **Inputs** part of the tool starts from the raw inputs provided from the user and goes towards the complete pool of input data used in the various Parametric CO2MPAS sub-models. A comprehensive analysis of the **Inputs** part can be found in the relative section bellow.
 
 **The Inputs Model**
-<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline.png" width="480">
+
+<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline_inputs.png" width="720">
 
 ### Step 2: Drivetrain
 
@@ -40,12 +43,28 @@ The **Drivetrain** part of the Parametric CO2MPAS includes the various sub-model
 The calculation starts from the velocity profile, and respecting the energy / power equilibriums in the various steps goes **backwards** from the forces applied to the vehicle and the wheels, to the final drive, the gearbox, (the clutch / torque converter), up to the output of the engine.
 
 **The Drivetrain Model**
-<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline_drivetrain.png" width="480">
+
+<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline_drivetrain.png" width="210">
   
 ### Step 3: Engine
 
+The **Engine** model includes the various sub-models related to the calculation of the speed, power, temperature and fuel consumption, starting from the engine's output speed and power towards the drivetrain.
+
+In order to calculate the cold start effect, along with the fuel consumption, the engine coolant temperature is required.  
+
+Here two options are available:
+1. Run the whole calculation in a loop, performing the calculation for each time step,
+2. Keep a **(semi-)vectorial approach** (--> double check that no loops are present), and use the [perturbations method](https://en.wikipedia.org/wiki/Perturbation_theory), starting from a constant temperature profile.
+
+The second method is chosen in order to optimize calculation time and the overall performance.
+
+**The Perturbations Model**: Starting from a constant temperature profile, and respecting the drivetrain model constraints in terms of speed and power required, a first estimation for the engine power, engine speed, and fuel consumption, is calculated. Using the estimated fuel consumption as an input, the thermal model provides a new temperature profile, and then the whole calculation is repeated. It has been demonstrated that over **three perturbation steps** a good estimation of the final temperature is achieved, which is then used for the calculation of the final engine speed, engine power and fuel consumtpion. More details on the methodology and the results of this method are provided [here]() (--> Build a page explaining better and providing results for the various steps of the perturbation method).      
+
 **The Engine Model / The Perturbations Model**
-<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline_drivetrain.png" width="480">
+
+<img src="https://github.com/stefanosts/reporting/blob/master/images/parametric/outline/outline_engine.png" width="720">
+
+_**Note:** As it can be seen in the figure above, the **Electrics Model** is included in the engine model, as it is not a direct part of the drivetrain. It affects the engine power via the power demand from the vehicle's electrics system, and mainly the operation of the alternator which is presumed to be mechanically connected to the engine. More details on the reasoning behind the operation of the electrics model can be found bellow, in the relative section._
 
 ### CO2MPAS Official 
 
@@ -58,20 +77,20 @@ Parametric CO2MPAS main inputs are provided in the table bellow.
 | Name | Units | Values / Comments | 
 | ---- | ----- | ----------------- | 
 | Aspiration Method | - | Turbo or Natural Aspiration / Turbo concerns all charging technologies | 
-| Dynamic Rolling Radius | mm | | 
-| Engine Capacity | cc | | 
-| Final Drive Ratio | - | | 
-| Fuel | - | | 
-| Gear Box Ratios | - | | 
+| Dynamic Rolling Radius | mm | Dynamic rolling radius of the wheel | 
+| Engine Capacity | cc | Engine's capacity | 
+| Final Drive Ratio | - | Final drive ratio | 
+| Fuel | - | Fuel can be gasoline, diesel, etc. | 
+| Gear Box Ratios | - | A dictionary with the gearbox ratios | 
 | Gear Box Type | - | manual or automatic | 
-| Mass in Running Order | kg | | 
-| Nominal Power | kW | | 
-| Nominal Speed | RPM | |
-| Nominal Torque | Nm | | 
-| Reference Mass | kg | | 
-| Start Stop Technology | - | | 
-| Stroke | mm | | 
-| Unladen Mass | kg | | 
+| Mass in Running Order | kg | As defined in ... | 
+| Nominal Power | kW | Nominal power of the ICE | 
+| Nominal Speed | RPM | Nominal speed of the ICE |
+| Nominal Torque | Nm | Nominal torque of the ICE | 
+| Reference Mass | kg | As defined in ... | 
+| Start Stop Technology | - | Declaring the presence of a S/S system | 
+| Stroke | mm | Cylinder's stroke | 
+| Unladen Mass | kg | As defined in ... | 
 | Velocity Profile | km/hr, sec, - | Velocity, Time, Gears | 
 | Wheel Drive | - | 2WD or 4WD | 
  
