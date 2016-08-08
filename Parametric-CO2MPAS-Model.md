@@ -155,11 +155,13 @@ A more detailed description of the temperature calculation model used in the Par
 
 # Results
 
-A pool of X cars is used for the calibration / validation of the tool. The main characteristics of those cars are provided in the table bellow, while several additional data which are calibrated by the Official CO2MPAS tool are known.
+A pool of 26 measured vehicles is used for the calibration / validation of the tool. The main characteristics of those cars are provided in the table bellow, while several additional data required are provided by the various calibration steps using the Official CO2MPAS tool.
 
---> Provide a table with the cars.
+**Pool of measured vehicles**
 
-Bellow the various calibration / validation steps of the tool are described, along with the their main results and a short discussion. 
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/validation/measured_cars.PNG)
+
+Bellow the various calibration / validation steps of the tool are described. Here, only the key results are presented, while a complete analysis can be found in the relevant GIST [here](https://gist.github.com/stefanosts/d2e8e38045afcfaf69efa65cf30721a7). The tool's version used for the results provided bellow is given in the _commit_: [e6d40f49](https://github.com/stefanosts/co2mpas/commit/e6d40f49a0f927b8712c7f20dca80777719388c5). 
 
 --> Build an ipython for the analysis of the various steps / of the _run_database_measured_cars_results.xlsx
 
