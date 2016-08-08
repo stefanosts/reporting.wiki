@@ -175,7 +175,7 @@ At a second step, Road Loads are excluded from the inputs, in order to assess th
 
 ### Running the Tool with the Main Set of Input Parameters
 
-The third step of the validation, target the evaluation of the full error introduced when all additional parameters of the Parametric Model are calculated as defined above. 
+The third step of the validation targets the evaluation of the full error introduced when all additional parameters of the Parametric Model are calculated as defined in the relative section. 
 
 This step constitutes also the **main validation of the new Parametric Tool as a complete and independent tool**.
 
@@ -195,7 +195,9 @@ The two figures bellow provide the simulation errors of the various steps on the
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/parametric/validation/aggr_results.PNG)
 
+**Discussion**
 
+To be filled.
 
 ## Fleet Validation
 
