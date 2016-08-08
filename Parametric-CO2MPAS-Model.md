@@ -197,7 +197,13 @@ The two figures bellow provide the simulation errors of the various steps on the
 
 **Discussion**
 
-To be filled.
+As expected both the average and the standard deviation of the error increase when the "unknowns* of the model increase. We see that in Step 1 an overall absolute mean error of **approx. 3%** is achieved, representing a "benchmark" of the various models' error when all parameters of the tool are provided as inputs. This figure approximately doubles for NEDC, with a lower effect for WLTP, when the road loads are calculated from the tool (Step 2). In Step 3, we obserce a lower increase of the mean absolute error over NEDC, and a higher increase over WLTP, while for both cycles the effect on the standard deviation of the error increases. 
+
+The previous results confirm the fact that a big part of the error comes from the Road Loads calculation, while it is evident that this error is more important in NEDC. This can be explained from the "unrealistic" nature - or even the "extreme optimization" - of the NEDC Road Loads, as compared to the ones of WLTP. Since the empirical formulas used in the calculation of the Road Loads come from "real" values, and not "officially reported" values, this result is both expected and justified.
+
+On the other hand, the error introduced on Step 3 - the calculation of the additional parameters of CO2MPAS Parametric - is as eplected minor for NEDC, but more important for WLTP. The latest could be justified by ..., but still needs to be further examined. Additionally, as expected this step has a higher effect on the startard deviation of the error, given that average values and linear interpolations are used. For vehicles close to the "average" vehicle measured, the error should be low, while when "extreme" cases / cars different than the average are studied the error should be increased. 
+
+As a conclusion for this validation exercise, it is noted that, **overall, the accuracy of the results are within the expected limits**, close to the various benchmarks of other simulation tools. As a next step, the tool is used to simulate a larger pool of cars, more accurately representing a complete fleet, and it's error, as compared to the reported CO2 emission values, is evaluated. 
 
 ## Fleet Validation
 
