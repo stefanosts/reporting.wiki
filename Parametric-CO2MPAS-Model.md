@@ -161,25 +161,43 @@ A pool of 26 measured vehicles is used for the calibration / validation of the t
 
 ![](https://github.com/stefanosts/reporting/blob/master/images/parametric/validation/measured_cars.PNG)
 
-Bellow the various calibration / validation steps of the tool are described. Here, only the key results are presented, while a complete analysis can be found in the relevant GIST [here](https://gist.github.com/stefanosts/d2e8e38045afcfaf69efa65cf30721a7). The tool's version used for the results provided bellow is given in the _commit_: [e6d40f49](https://github.com/stefanosts/co2mpas/commit/e6d40f49a0f927b8712c7f20dca80777719388c5). 
+Bellow the various calibration / validation steps of the tool are described. Here, only the key results are presented, while a complete analysis can be found in the relevant [GIST](https://gist.github.com/stefanosts/d2e8e38045afcfaf69efa65cf30721a7). The tool's version used for the results provided bellow is given in the _commit_: [e6d40f49](https://github.com/stefanosts/co2mpas/commit/e6d40f49a0f927b8712c7f20dca80777719388c5). 
 
---> Build an ipython for the analysis of the various steps / of the _run_database_measured_cars_results.xlsx
-
-## Running the Tool with the Full Set of Input Parameters
+### Step 1: Running the Tool with the Full Set of Input Parameters
 
 The target of this step is to evaluate the error / the accuracy of the tool when the **different submodels & functions** - as compared with the Official Tool - are used. 
 
 In order to achieve that the complete set of parameters used by the tool are provided as an input - those parameters are defined after the simulation, calibration and prediction, of the pool of vehicles with the Official CO2MPAS Tool.
 
-## Running the Tool with the Main Set of Input Parameters plus the Road Loads
+### Step 2: Running the Tool with the Full Set of Input Parameters excluding the Road Loads
 
-At a second step, only the main set of parameters are used as an input, in addition with the road loads. This step targets the definition of the error introduced when the additional parameters of the Parametric Model are calculated as defined above, excluding the effect of the road loads definition.
+At a second step, Road Loads are excluded from the inputs, in order to assess the error introduced by the Road Loads calculation - which consists one of the keys parts of the tool and thus it is an important source of the tool's overall innacuracy.
 
-## Running the Tool with the Main Set of Input Parameters
+### Running the Tool with the Main Set of Input Parameters
 
-The third step of the validation, target the evaluation of the full error introduced when road loads are also calculated as defined above. 
+The third step of the validation, target the evaluation of the full error introduced when all additional parameters of the Parametric Model are calculated as defined above. 
 
-This step constitutes also the main validation of the new Parametric Tool as a complete and independent tool.
+This step constitutes also the **main validation of the new Parametric Tool as a complete and independent tool**.
+
+### Results 
+
+The two figures bellow provide the simulation errors of the various steps on the NEDC and WLTP, while the table presents the aggregated results of the validation.
+
+**NEDC Simulation Error**
+
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/validation/nedc_errors.png)
+
+**WLTP Simulation Error**
+
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/validation/wltp_errors.png)
+
+**Summary Results**
+
+![](https://github.com/stefanosts/reporting/blob/master/images/parametric/validation/aggr_results.PNG)
+
+
+
+## Fleet Validation
 
 ## Validation using Real Trips Data
 
