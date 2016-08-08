@@ -1,8 +1,8 @@
 The present section provides a short description of the **_parametric CO2MPAS model_**, which can be found [here](https://github.com/stefanosts/co2mpas/tree/parametric).
 
-The **_parametric CO2MPAS model_** is based on the **v1.1.1 version of CO2MPAS** (_commit:_ [113b09b](https://github.com/JRCSTU/co2mpas/commit/113b09b23d1865aec74676eaf68d510e3009e159)), while the main differences between the two models are described bellow.
+The **_parametric CO2MPAS model_** is based on the **v1.1.1 version of CO2MPAS** (_commit:_ [113b09b](https://github.com/JRCSTU/co2mpas/commit/113b09b23d1865aec74676eaf68d510e3009e159)). The main difference between the two tools stands on the inputs used and on the various simulation steps. Parametric CO2MPAS consists a "simpler" version of the tool targeting to fleet simulation analysis where test instantaneous data for the simulated vehicles are not available, while the purpose of the Official CO2MPAS tool is well defined as the back-translation of WLTP measured data to the NEDC equivalent values.
 
-In the purpose section the reasoning behind the development of this tool is given, while on the methodology section the tool is described highlighting the differences among the two models, the Parametric CO2MPAS model and the Official CO2MPAS model. Last, on the results section, the validation of the tool towards a pool of measured cars is presented. 
+In the following sections the reasoning behind the development of this tool is further explained, while on the methodology section the tool is described highlighting the core structure and the core models. Last, on the results section, the validation of the tool on its NEDC and WLTP simulation accuracy is presented for a pool of measured cars. 
 
 # Purpose
 
@@ -14,7 +14,7 @@ Parametric CO2MPAS builds on the [Official CO2MPAS Model](https://co2mpas.io/), 
 - ...
 - ...
 
-The current exercise targets the expansion of the official tool's functionalities, mainly adding the capability of running simulations only with "parametric" - e.g. not arrays - input data, and thus by-passing the calibration steps. A detailed explanation of the previous, along with the definition of the additional inputs required to achieve that, is presented bellow. 
+The current exercise targets the expansion of the official tool's functionalities, mainly adding the **capability of running simulations only with "parametric" - e.g. not arrays - input data**, and thus by-passing the calibration steps. A detailed explanation of the previous, along with the definition of the additional inputs required to achieve that, is presented bellow. 
 
 # Methodology
 
