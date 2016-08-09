@@ -173,7 +173,7 @@ In order to achieve that the complete set of parameters used by the tool are pro
 
 At a second step, Road Loads are excluded from the inputs, in order to assess the error introduced by the Road Loads calculation - which consists one of the keys parts of the tool and thus it is an important source of the tool's overall innacuracy.
 
-### Running the Tool with the Main Set of Input Parameters
+### Step 3: Running the Tool with the Main Set of Input Parameters
 
 The third step of the validation targets the evaluation of the full error introduced when all additional parameters of the Parametric Model are calculated as defined in the relative section. 
 
